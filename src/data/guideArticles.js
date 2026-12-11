@@ -18,7 +18,6 @@ export const articles = [
     title: '如何一次考上營業登記',
     excerpt: '分享兩週衝刺備考經驗，包含法規與地理科目的諧音記法、是非題策略，以及考前確認考試範圍的重要性。',
     lastUpdated: '2026年2月',
-    professionalReview: true,
     sections: [
       {
         h2: '備考時程規劃',
@@ -108,7 +107,6 @@ export const articles = [
     title: '計程車司機需要具備什麼資格？',
     excerpt: '詳細說明年齡、職業駕照、執業登記證、良民證與交通違規紀錄等硬性要求，以及靠行掛牌流程。',
     lastUpdated: '2026年2月',
-    professionalReview: true,
     sections: [
       {
         h2: '年齡與基本條件',
@@ -116,8 +114,8 @@ export const articles = [
           {
             h3: '年齡限制',
             content: [
-              '要成為計程車司機，通常須年滿 21 歲以上、65 歲以下。滿 60 歲者需每年接受體格檢查，通過後才能繼續執業。',
-              '報考職業駕照須滿 20 歲、未滿 65 歲；報考執業登記證通常 20 歲以上，70 歲以上須經特殊審核。'
+              '要成為計程車司機，通常須年滿 20 歲以上。滿 60 歲者需每年接受體格檢查，通過後才能繼續執業。',
+              '報考職業駕照須滿 20 歲、未滿 65 歲；報考執業登記證須滿 20 歲，70 歲以上須經特殊審核。'
             ]
           },
           {
@@ -196,7 +194,6 @@ export const articles = [
     title: '什麼是職業小客車駕照？',
     excerpt: '解釋一般駕照與職業駕照的差異，報考體檢注意事項，以及路考 S 型、T 型等重點。',
     lastUpdated: '2026年2月',
-    professionalReview: true,
     sections: [
       {
         h2: '一般駕照與職業駕照的差異',
@@ -267,7 +264,6 @@ export const articles = [
     title: '什麼是計程車營業登記？',
     excerpt: '說明測驗流程、領證程序與年度查驗制度，執業登記證與職業駕照的差異。',
     lastUpdated: '2026年2月',
-    professionalReview: true,
     sections: [
       {
         h2: '執業登記證與職業駕照的區別',
@@ -342,7 +338,6 @@ export const articles = [
     title: '計程車司機收入分析',
     excerpt: '油資、保養、靠行費等成本計算，尖峰離峰營收差異，官方統計與實際收入分析。',
     lastUpdated: '2026年2月',
-    professionalReview: true,
     sections: [
       {
         h2: '官方平均數據',
@@ -427,7 +422,6 @@ export const articles = [
     title: '台灣 Uber 司機比較',
     excerpt: '多元計程車與傳統小黃的優缺點、抽成比例、客源差異與工作條件比較。',
     lastUpdated: '2026年2月',
-    professionalReview: true,
     sections: [
       {
         h2: '多元化計程車與傳統小黃的差異',

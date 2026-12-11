@@ -1,9 +1,15 @@
 import { Link } from 'react-router-dom'
+import SEOHead from './SEOHead'
 import './PrivacyPolicy.css'
 
 function PrivacyPolicy() {
   return (
     <div className="privacy-page">
+      <SEOHead 
+        title="隱私權聲明"
+        description="計程車執業登記證題庫練習平台隱私權聲明，說明我們如何收集、使用、儲存及保護您的個人資料。"
+        path="/privacy"
+      />
       <header className="privacy-header">
         <Link to="/" className="back-link">← 返回首頁</Link>
         <h1>隱私權聲明</h1>

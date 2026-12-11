@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react'
 import { loadQuestionBank, filterQuestionsByRange, shuffleQuestions } from '../utils/questionLoader'
 import { getQuestionBankPath } from '../data/questionStructure'
 import QuizResult from './QuizResult'
-import AdBanner from './AdBanner'
 import './QuizPage.css'
 
 function QuizPage({ quizConfig, onBack }) {
@@ -318,14 +317,6 @@ function QuizPage({ quizConfig, onBack }) {
       </header>
 
       <div className="quiz-content">
-        {/* 答題頁最上方低調橫幅廣告 */}
-        <div className="quiz-top-ad">
-          <AdBanner 
-            position="horizontal" 
-            adSlot="你的970x90廣告ID" 
-            className="quiz-ad-banner"
-          />
-        </div>
         <div className="question-card">
           <div className="question-number">題目 {currentQuestion.id}</div>
           <h3 className="question-text">{currentQuestion.question}</h3>
