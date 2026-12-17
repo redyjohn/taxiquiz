@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { questionStructure } from '../data/questionStructure'
 import SEOHead from './SEOHead'
 import './HomePage.css'
@@ -115,15 +116,43 @@ function HomePage({ onStartQuiz, onBack }) {
     setSelectedRange(range)
   }
 
-  const handleStart = () => {
+  const handleStart = (extra = {}) => {
     if (selectedCategory && selectedType && selectedRange) {
       onStartQuiz({
         category: selectedCategory,
         type: selectedType,
         region: selectedRegion || "",
-        range: selectedRange
+        range: selectedRange,
+        ...extra,
       })
     }
+  }
+
+  const handleTimedMock = () => {
+    // 計時模考：法規或地理的「模擬測驗」優先；否則用當前選擇
+    if (selectedCategory === '法規') {
+      onStartQuiz({
+        category: '法規',
+        type: '模擬測驗',
+        region: '',
+        range: { start: 1, end: 50, label: '計時模考' },
+        timed: true,
+        timeLimitSeconds: 1800,
+      })
+      return
+    }
+    if (selectedCategory === '地理' && selectedRegion) {
+      onStartQuiz({
+        category: '地理',
+        type: '縣市綜合測驗',
+        region: selectedRegion,
+        range: { start: 1, end: 100, label: '計時模考' },
+        timed: true,
+        timeLimitSeconds: 2400,
+      })
+      return
+    }
+    handleStart({ timed: true, timeLimitSeconds: 1800 })
   }
 
   const renderExamDistricts = () => {
@@ -258,7 +287,14 @@ function HomePage({ onStartQuiz, onBack }) {
           </button>
         )}
         <h1>計程車執業登記證 題庫練習系統</h1>
-        <p>選擇您要練習的題目範圍</p>
+        <p>選擇您要練習的題目範圍。答題後可看解析；亦可使用計時模考、錯題本與進度統計。</p>
+        <p className="practice-tools">
+          <Link to="/study">題庫解析專區</Link>
+          {' · '}
+          <Link to="/notebook">我的錯題本</Link>
+          {' · '}
+          <Link to="/progress">練習進度</Link>
+        </p>
       </header>
 
       <div className="selection-container">
@@ -289,10 +325,35 @@ function HomePage({ onStartQuiz, onBack }) {
                 <p>🚧 此題庫正在更新中，敬請期待！</p>
               </div>
             ) : (
-              <button className="start-button" onClick={handleStart}>
-                開始練習
-              </button>
+              <div className="start-buttons">
+                <button className="start-button" onClick={() => handleStart()}>
+                  開始練習
+                </button>
+                <button className="start-button timed-button" onClick={handleTimedMock}>
+                  計時模考（隨機抽題）
+                </button>
+              </div>
             )}
+          </div>
+        )}
+
+        {!selectedCategory && (
+          <div className="start-section">
+            <button
+              className="start-button timed-button"
+              onClick={() =>
+                onStartQuiz({
+                  category: '法規',
+                  type: '模擬測驗',
+                  region: '',
+                  range: { start: 1, end: 50, label: '計時模考' },
+                  timed: true,
+                  timeLimitSeconds: 1800,
+                })
+              }
+            >
+              快速開始：法規 50 題計時模考（30 分鐘）
+            </button>
           </div>
         )}
       </div>

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { loadQuestionBank, filterQuestionsByRange, shuffleQuestions } from '../utils/questionLoader'
 import { getQuestionBankPath } from '../data/questionStructure'
 import QuizResult from './QuizResult'
@@ -12,10 +12,27 @@ function QuizPage({ quizConfig, onBack }) {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
   const [isAnswered, setIsAnswered] = useState(false)
+  const [secondsLeft, setSecondsLeft] = useState(
+    quizConfig?.timed ? (quizConfig.timeLimitSeconds || 1800) : null
+  )
+  const timedOutRef = useRef(false)
 
   useEffect(() => {
     loadQuestions()
   }, [])
+
+  useEffect(() => {
+    if (!quizConfig?.timed || showResult || secondsLeft === null) return undefined
+    if (secondsLeft <= 0) {
+      if (!timedOutRef.current) {
+        timedOutRef.current = true
+        setShowResult(true)
+      }
+      return undefined
+    }
+    const timer = setTimeout(() => setSecondsLeft((s) => s - 1), 1000)
+    return () => clearTimeout(timer)
+  }, [secondsLeft, quizConfig?.timed, showResult])
 
   const buildSimulatedRegulationsQuestions = async () => {
     const mcPath = getQuestionBankPath('法規', '選擇題', '')
@@ -160,35 +177,18 @@ function QuizPage({ quizConfig, onBack }) {
   }
 
   const handleAnswerSelect = (questionId, answerIndex) => {
-    // 允許用戶隨時更換答案
+    // 已作答後不可再改（以便閱讀解析）；計時模考同樣鎖定
+    if (answers[questionId] !== undefined) return
+
     const nextAnswers = {
       ...answers,
       [questionId]: answerIndex
     }
     setAnswers(nextAnswers)
-    
-    // 更新當前題目的已回答狀態（用於判斷是否可以進入下一題）
+
     const currentQuestionId = questions[currentIndex].id
     if (questionId === currentQuestionId) {
       setIsAnswered(true)
-      
-      // 保存當前索引和題目長度，避免閉包問題
-      const currentIdx = currentIndex
-      const totalQuestions = questions.length
-      
-      // 自動跳轉到下一題
-      setTimeout(() => {
-        if (currentIdx < totalQuestions - 1) {
-          const nextIndex = currentIdx + 1
-          setCurrentIndex(nextIndex)
-          // 檢查下一題是否已回答
-          const nextQuestionId = questions[nextIndex].id
-          setIsAnswered(nextAnswers[nextQuestionId] !== undefined)
-        } else {
-          // 最後一題，自動提交
-          setShowResult(true)
-        }
-      }, 300) // 300ms 延遲，讓用戶看到選擇效果後再跳轉
     }
   }
 
@@ -302,9 +302,13 @@ function QuizPage({ quizConfig, onBack }) {
             <h2>
               {quizConfig.category} - {quizConfig.type}
               {quizConfig.region && ` - ${quizConfig.region}`}
+              {quizConfig.timed ? '（計時模考）' : ''}
             </h2>
             <p className="progress">
               第 {currentIndex + 1} 題 / 共 {questions.length} 題
+              {quizConfig.timed && secondsLeft !== null && (
+                <> · 剩餘 {Math.floor(secondsLeft / 60)}:{String(secondsLeft % 60).padStart(2, '0')}</>
+              )}
             </p>
           </div>
         </div>
@@ -324,14 +328,19 @@ function QuizPage({ quizConfig, onBack }) {
           <div className="options-container">
             {currentQuestion.options.map((option, index) => {
               const isSelected = selectedAnswer === index
+              const revealed = selectedAnswer !== undefined
+              const isCorrect = index === currentQuestion.correctAnswer
 
               return (
                 <button
                   key={index}
                   className={`option-button ${
                     isSelected ? 'selected' : ''
+                  } ${revealed && isCorrect ? 'correct' : ''} ${
+                    revealed && isSelected && !isCorrect ? 'incorrect' : ''
                   }`}
                   onClick={() => handleAnswerSelect(currentQuestion.id, index)}
+                  disabled={revealed}
                 >
                   <span className="option-label">
                     {String.fromCharCode(65 + index)}.
@@ -341,6 +350,22 @@ function QuizPage({ quizConfig, onBack }) {
               )
             })}
           </div>
+
+          {selectedAnswer !== undefined && (
+            <div className="answer-feedback">
+              <p className={selectedAnswer === currentQuestion.correctAnswer ? 'feedback-ok' : 'feedback-bad'}>
+                {selectedAnswer === currentQuestion.correctAnswer ? '✓ 答對了' : '✗ 答錯了'}
+                {' '}正確答案：{String.fromCharCode(65 + currentQuestion.correctAnswer)}. {currentQuestion.options[currentQuestion.correctAnswer]}
+              </p>
+              {currentQuestion.explanation && (
+                <div className="explanation-box">
+                  <strong>解析：</strong>
+                  <p>{currentQuestion.explanation}</p>
+                </div>
+              )}
+              <p className="explanation-note">解析由本站整理供學習參考，正式以官方題庫為準。</p>
+            </div>
+          )}
         </div>
 
         <div className="quiz-controls">

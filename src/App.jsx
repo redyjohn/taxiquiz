@@ -12,6 +12,10 @@ import AboutPage from './components/AboutPage'
 import ContactPage from './components/ContactPage'
 import TermsPage from './components/TermsPage'
 import NotFoundPage from './components/NotFoundPage'
+import StudyHubPage from './components/StudyHubPage'
+import StudyChunkPage from './components/StudyChunkPage'
+import WrongNotebookPage from './components/WrongNotebookPage'
+import ProgressPage from './components/ProgressPage'
 import Footer from './components/Footer'
 import './App.css'
 
@@ -46,6 +50,10 @@ function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/terms" element={<TermsPage />} />
+            <Route path="/study" element={<StudyHubPage />} />
+            <Route path="/study/:bankId/:page" element={<StudyChunkPage />} />
+            <Route path="/notebook" element={<WrongNotebookPage />} />
+            <Route path="/progress" element={<ProgressPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </div>

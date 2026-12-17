@@ -74,6 +74,13 @@ function WelcomePage({ onNavigate }) {
                 <p>考試注意事項與準備技巧</p>
               </div>
             </Link>
+            <Link to="/study" className="welcome-button guide-button">
+              <div className="button-icon">📝</div>
+              <div className="button-content">
+                <h3>題庫解析專區</h3>
+                <p>題目、答案與學習解析導讀</p>
+              </div>
+            </Link>
           </div>
         </section>
 

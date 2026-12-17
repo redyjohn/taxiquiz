@@ -61,7 +61,7 @@ export async function loadQuestionBank(path) {
                  firstQuestion.correctAnswer === undefined &&
                  Array.isArray(firstQuestion.options)) {
           data.questions = data.questions.map(q => {
-            const { correct_answer, ...rest } = q
+            const { correct_answer, explanation, ...rest } = q
             // 將 1-based 索引轉換為 0-based 索引（correct_answer: 2 表示第二個選項，應轉為索引 1）
             let correctAnswerIndex = correct_answer
             if (typeof correct_answer === 'number' && correct_answer > 0) {
@@ -69,7 +69,8 @@ export async function loadQuestionBank(path) {
             }
             return {
               ...rest,
-              correctAnswer: correctAnswerIndex
+              correctAnswer: correctAnswerIndex,
+              ...(explanation ? { explanation } : {})
             }
           })
         }

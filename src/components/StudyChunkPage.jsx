@@ -1,0 +1,128 @@
+import { useEffect, useState } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import SEOHead from './SEOHead'
+import { getStudyBank, STUDY_CHUNK_SIZE, getChunkRange } from '../data/studyBanks'
+import { loadQuestionBank } from '../utils/questionLoader'
+import './StudyPages.css'
+
+function formatAnswer(q) {
+  if (!q.options || q.correctAnswer === undefined) return '—'
+  const letter = String.fromCharCode(65 + q.correctAnswer)
+  return `${letter}. ${q.options[q.correctAnswer]}`
+}
+
+function StudyChunkPage() {
+  const { bankId, page } = useParams()
+  const bank = getStudyBank(bankId)
+  const pageNum = Math.max(1, parseInt(page, 10) || 1)
+  const [questions, setQuestions] = useState([])
+  const [total, setTotal] = useState(0)
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState(null)
+
+  useEffect(() => {
+    let cancelled = false
+    async function load() {
+      if (!bank) {
+        setError('找不到此題庫')
+        setLoading(false)
+        return
+      }
+      try {
+        setLoading(true)
+        const data = await loadQuestionBank(bank.path)
+        if (cancelled) return
+        const all = data.questions || []
+        setTotal(all.length)
+        const { start, end } = getChunkRange(pageNum, all.length)
+        setQuestions(all.filter((q) => q.id >= start && q.id <= end))
+        setError(null)
+      } catch (err) {
+        if (!cancelled) setError(err.message)
+      } finally {
+        if (!cancelled) setLoading(false)
+      }
+    }
+    load()
+    return () => { cancelled = true }
+  }, [bank, pageNum])
+
+  if (!bank) {
+    return (
+      <div className="study-page">
+        <SEOHead title="找不到題庫" noIndex />
+        <p>找不到此題庫。<Link to="/study">返回解析專區</Link></p>
+      </div>
+    )
+  }
+
+  const totalPages = Math.max(1, Math.ceil(total / STUDY_CHUNK_SIZE))
+  const { start, end } = getChunkRange(pageNum, total || 1)
+  const title = `${bank.title}（第 ${pageNum} 頁）`
+  const description = `${bank.description} 第 ${start}-${end} 題，含正確答案與解析。`
+
+  return (
+    <div className="study-page">
+      <SEOHead
+        title={title}
+        description={description}
+        path={`/study/${bank.id}/${pageNum}`}
+      />
+      <header className="study-header">
+        <Link to="/study" className="back-link">← 返回解析專區</Link>
+        <h1>{bank.title}</h1>
+        <p className="study-lead">
+          第 {pageNum} / {totalPages || '…'} 頁（題號 {start}-{end || '…'}）
+        </p>
+        <p className="study-disclaimer">
+          解析由本站整理供學習參考，正式以官方題庫與警察／監理機關公告為準。
+        </p>
+      </header>
+
+      {loading && <p className="study-status">載入題目中…</p>}
+      {error && <p className="study-status error">載入失敗：{error}</p>}
+
+      {!loading && !error && (
+        <div className="study-questions">
+          {questions.map((q) => (
+            <article key={q.id} className="study-question-card" id={`q-${q.id}`}>
+              <h2>第 {q.id} 題</h2>
+              <p className="study-q-text">{q.question}</p>
+              {q.options && (
+                <ul className="study-options">
+                  {q.options.map((opt, idx) => (
+                    <li
+                      key={idx}
+                      className={idx === q.correctAnswer ? 'correct' : ''}
+                    >
+                      {String.fromCharCode(65 + idx)}. {opt}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <p className="study-answer"><strong>正確答案：</strong>{formatAnswer(q)}</p>
+              {q.explanation && (
+                <div className="study-explanation">
+                  <strong>解析：</strong>
+                  <p>{q.explanation}</p>
+                </div>
+              )}
+            </article>
+          ))}
+        </div>
+      )}
+
+      <nav className="study-pagination">
+        {pageNum > 1 && (
+          <Link to={`/study/${bank.id}/${pageNum - 1}`}>← 上一頁</Link>
+        )}
+        <Link to="/study">目錄</Link>
+        {pageNum < totalPages && (
+          <Link to={`/study/${bank.id}/${pageNum + 1}`}>下一頁 →</Link>
+        )}
+      </nav>
+    </div>
+  )
+}
+
+export default StudyChunkPage

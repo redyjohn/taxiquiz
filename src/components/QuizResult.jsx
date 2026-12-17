@@ -1,3 +1,6 @@
+import { useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import { saveWrongQuestions, recordQuizSession } from '../utils/studyProgress'
 import './QuizResult.css'
 
 function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWrongQuestions }) {
@@ -6,12 +9,20 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
   ).length
   const totalCount = questions.length
   const score = Math.round((correctCount / totalCount) * 100)
-  const isPassing = score >= 60
 
-  // 篩選出錯誤的題目
   const wrongQuestions = questions.filter(
     (q) => answers[q.id] !== q.correctAnswer
   )
+
+  useEffect(() => {
+    saveWrongQuestions(questions, answers, quizConfig)
+    recordQuizSession({
+      quizConfig,
+      total: totalCount,
+      correct: correctCount,
+      timed: !!quizConfig.timed,
+    })
+  }, [])
 
   const getScoreColor = () => {
     if (score >= 80) return '#FFB800'
@@ -34,6 +45,7 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
           <p>
             {quizConfig.category} - {quizConfig.type}
             {quizConfig.region && ` - ${quizConfig.region}`}
+            {quizConfig.timed ? '（計時模考）' : ''}
           </p>
         </header>
 
@@ -50,13 +62,18 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
           <p className="score-detail">
             答對 {correctCount} 題 / 共 {totalCount} 題
           </p>
+          <p className="score-detail">
+            錯題已自動存入 <Link to="/notebook">我的錯題本</Link>
+            {' · '}
+            <Link to="/progress">查看練習進度</Link>
+          </p>
         </div>
 
         {wrongQuestions.length > 0 ? (
           <div className="answer-review">
             <h3>錯誤題目詳情（共 {wrongQuestions.length} 題）</h3>
             <div className="questions-list">
-              {wrongQuestions.map((question, index) => {
+              {wrongQuestions.map((question) => {
                 const userAnswer = answers[question.id]
                 const userAnswerText =
                   userAnswer !== undefined
@@ -92,6 +109,12 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
                         {correctAnswerText}
                       </div>
                     </div>
+                    {question.explanation && (
+                      <div className="review-explanation">
+                        <strong>解析：</strong>
+                        <p>{question.explanation}</p>
+                      </div>
+                    )}
                   </div>
                 )
               })}
@@ -100,7 +123,7 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
         ) : (
           <div className="answer-review">
             <div className="perfect-score">
-              <h3>🎉 恭喜！全部答對！</h3>
+              <h3>恭喜！全部答對！</h3>
               <p>您完美地完成了這次測驗！</p>
             </div>
           </div>
@@ -108,8 +131,8 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
 
         <div className="result-actions">
           {wrongQuestions.length > 0 && (
-            <button 
-              className="action-button retry-wrong" 
+            <button
+              className="action-button retry-wrong"
               onClick={onRetryWrongQuestions}
             >
               錯題再回答
@@ -119,7 +142,7 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
             重新測驗
           </button>
           <button className="action-button primary" onClick={onBack}>
-            返回首頁
+            返回練習選單
           </button>
         </div>
       </div>
@@ -128,6 +151,3 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
 }
 
 export default QuizResult
-
-
-

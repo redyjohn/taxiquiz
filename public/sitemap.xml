@@ -1,88 +1,313 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
   <url>
-    <loc>https://taiwantaxiquiz.vercel.app/</loc>
-    <lastmod>2026-02-01</lastmod>
+    <loc>https://taiwantaxiquiz.vercel.app</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
-  
-  <url>
-    <loc>https://taiwantaxiquiz.vercel.app/guide</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/about</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
-  <url>
-    <loc>https://taiwantaxiquiz.vercel.app/contact</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/privacy</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/contact</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/terms</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/1</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/2</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/3</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/4</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/5</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/6</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/7</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/8</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/9</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/10</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/11</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-mc/12</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/1</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/2</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/3</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/4</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/5</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/6</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/7</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/8</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/9</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/10</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/11</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/regulations-tf/12</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-mc/1</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-mc/2</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-mc/3</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-mc/4</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/1</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/2</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/3</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/4</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/5</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/6</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/7</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/8</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taichung-mc/9</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-tf/1</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-tf/2</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-tf/3</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/study/taipei-tf/4</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/guide/how-to-pass</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/guide/driver-qualifications</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/guide/professional-license</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/guide/business-registration</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/guide/income-analysis</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-  
   <url>
     <loc>https://taiwantaxiquiz.vercel.app/guide/uber-comparison</loc>
-    <lastmod>2026-02-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
   </url>
-
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/application-process</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/study-with-this-site</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/common-traps</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/geography-study-tips</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/exam-day-checklist</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/after-passing</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/faq</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide/taxi-vs-ridehail-rules</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://taiwantaxiquiz.vercel.app/guide</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
 </urlset>
