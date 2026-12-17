@@ -1,0 +1,150 @@
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  color: #e0e0e0;
+  padding: 2rem;
+}
+
+.contact-header {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+}
+
+.contact-header .back-link {
+  color: #00D4FF;
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.contact-header .back-link:hover {
+  color: #FFB800;
+}
+
+.contact-header h1 {
+  color: #FFB800;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.contact-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-content section {
+  margin-bottom: 2.5rem;
+}
+
+.contact-content h2 {
+  color: #00D4FF;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid rgba(0, 212, 255, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+.contact-intro p {
+  line-height: 1.8;
+  color: #c0c0c0;
+}
+
+.contact-methods {
+  display: flex;
+  justify-content: center;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 184, 0, 0.3);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.contact-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.contact-card h3 {
+  color: #FFB800;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-card p {
+  color: #c0c0c0;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.contact-email {
+  display: inline-block;
+  background: linear-gradient(135deg, #FFB800, #ff9500);
+  color: #1a1a2e;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-email:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 184, 0, 0.4);
+}
+
+.faq-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.faq-item h3 {
+  color: #FFB800;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.faq-item p {
+  color: #c0c0c0;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.response-time p {
+  color: #c0c0c0;
+  line-height: 1.8;
+  background: rgba(0, 212, 255, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #00D4FF;
+}
+
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 1rem;
+  }
+
+  .contact-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .contact-content h2 {
+    font-size: 1.25rem;
+  }
+
+  .contact-card {
+    padding: 1.5rem;
+  }
+}

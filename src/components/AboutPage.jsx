@@ -1,9 +1,15 @@
 import { Link } from 'react-router-dom'
+import SEOHead from './SEOHead'
 import './AboutPage.css'
 
 function AboutPage() {
   return (
     <div className="about-page">
+      <SEOHead 
+        title="關於我們"
+        description="計程車執業登記證題庫練習平台，為有意成為計程車司機的學員提供免費、易用的線上題庫練習服務。"
+        path="/about"
+      />
       <header className="about-header">
         <Link to="/" className="back-link">← 返回首頁</Link>
         <h1>關於我們</h1>
@@ -22,7 +28,7 @@ function AboutPage() {
           <ul>
             <li><strong>完整題庫涵蓋：</strong>法規與地理兩大類別，涵蓋全台 22 縣市考區</li>
             <li><strong>多元練習模式：</strong>選擇題、是非題、模擬測驗、縣市綜合測驗</li>
-            <li><strong>即時反饋：</strong>答題後立即顯示正確答案與解析</li>
+            <li><strong>即時反饋：</strong>答題後立即顯示正確答案</li>
             <li><strong>題庫導讀：</strong>可完整瀏覽所有題目與正確答案</li>
             <li><strong>考試注意事項：</strong>提供考照流程、準備技巧與相關資訊</li>
           </ul>

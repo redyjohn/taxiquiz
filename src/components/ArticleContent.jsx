@@ -1,4 +1,5 @@
 import { Link, useParams, useNavigate } from 'react-router-dom'
+import SEOHead from './SEOHead'
 import { getArticleBySlug, getArticleTitleBySlug } from '../data/guideArticles'
 import './ArticleContent.css'
 
@@ -10,6 +11,12 @@ function ArticleContent() {
   if (!article) {
     return (
       <div className="article-content-page">
+        <SEOHead 
+          title="找不到文章"
+          description="您要找的文章不存在或已被移除。"
+          path={`/guide/${slug}`}
+          noIndex={true}
+        />
         <div className="article-error">
           <p>找不到此文章</p>
           <Link to="/guide">返回考照百科中心</Link>
@@ -20,6 +27,12 @@ function ArticleContent() {
 
   return (
     <div className="article-content-page">
+      <SEOHead 
+        title={article.title}
+        description={article.excerpt}
+        path={`/guide/${slug}`}
+        article={{ modifiedTime: '2026-02-01' }}
+      />
       <header className="article-header">
         <button
           type="button"
@@ -31,9 +44,6 @@ function ArticleContent() {
         <h1>{article.title}</h1>
         <div className="article-meta">
           <span>最後更新日期：{article.lastUpdated}</span>
-          {article.professionalReview && (
-            <span className="professional-badge">專業編輯團隊審核</span>
-          )}
         </div>
       </header>
 

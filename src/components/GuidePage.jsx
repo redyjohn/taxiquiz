@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { loadQuestionBank } from '../utils/questionLoader'
 import { getQuestionBankPath, questionStructure } from '../data/questionStructure'
+import SEOHead from './SEOHead'
 import './GuidePage.css'
 
 // 考區與包含地區的對應
@@ -298,6 +299,12 @@ function GuidePage({ onBack }) {
 
   return (
     <div className="guide-page">
+      <SEOHead 
+        title="題庫導讀"
+        description="瀏覽計程車執業登記證完整題庫，包含法規與地理類別所有題目與正確答案。"
+        path="/read"
+        noIndex={true}
+      />
       <header className="guide-header">
         <button className="back-button" onClick={onBack}>
           ← 返回首頁

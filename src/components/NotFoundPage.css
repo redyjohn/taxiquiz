@@ -1,0 +1,126 @@
+.not-found-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.not-found-content {
+  text-align: center;
+  max-width: 600px;
+}
+
+.error-code {
+  font-size: 8rem;
+  font-weight: bold;
+  color: #FFB800;
+  line-height: 1;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 40px rgba(255, 184, 0, 0.3);
+}
+
+.not-found-content h1 {
+  color: #e0e0e0;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.not-found-content > p {
+  color: #888;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.not-found-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.home-button,
+.guide-button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-button {
+  background: linear-gradient(135deg, #FFB800, #ff9500);
+  color: #1a1a2e;
+}
+
+.guide-button {
+  background: rgba(0, 212, 255, 0.2);
+  color: #00D4FF;
+  border: 1px solid #00D4FF;
+}
+
+.home-button:hover,
+.guide-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 184, 0, 0.3);
+}
+
+.helpful-links {
+  text-align: left;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.helpful-links h2 {
+  color: #00D4FF;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.helpful-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.helpful-links li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.helpful-links li:last-child {
+  border-bottom: none;
+}
+
+.helpful-links a {
+  color: #FFB800;
+  text-decoration: none;
+}
+
+.helpful-links a:hover {
+  color: #00D4FF;
+}
+
+@media (max-width: 600px) {
+  .error-code {
+    font-size: 5rem;
+  }
+
+  .not-found-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+  }
+
+  .home-button,
+  .guide-button {
+    width: 100%;
+    text-align: center;
+  }
+}

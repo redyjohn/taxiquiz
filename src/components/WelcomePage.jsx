@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import AdBanner from './AdBanner'
+import SEOHead from './SEOHead'
 import { getAllArticlesWithSummary } from '../data/guideArticles'
 import './WelcomePage.css'
 
@@ -8,6 +8,10 @@ function WelcomePage({ onNavigate }) {
 
   return (
     <div className="welcome-page">
+      <SEOHead 
+        path="/"
+        description="2026 計程車執業登記證題庫練習，提供全台 22 縣市地理題庫與法規題庫、模擬測驗。免費線上測驗幫助您一次通過執業登記證考試。"
+      />
       <header className="welcome-header">
         <p className="site-branding">計程車執業登記證題庫練習</p>
         <p className="welcome-subtitle">2026 最新全台地理與法規模擬測驗</p>
@@ -45,47 +49,31 @@ function WelcomePage({ onNavigate }) {
           <p className="guide-cta">準備好了嗎？請在下方選擇您的考區開始練習</p>
         </article>
 
-        <div className="welcome-ad-top">
-          <AdBanner
-            position="horizontal"
-            adSlot="你的970x90廣告ID"
-            className="welcome-ad-banner"
-          />
-        </div>
 
         <section className="function-section">
           <h2>立即開始線上模擬測驗</h2>
           <div className="welcome-buttons">
-            <button
-              className="welcome-button guide-button"
-              onClick={() => onNavigate('read')}
-            >
+            <Link to="/read" className="welcome-button guide-button">
               <div className="button-icon">📖</div>
               <div className="button-content">
                 <h3>題庫導讀</h3>
                 <p>了解題庫結構與使用說明</p>
               </div>
-            </button>
-            <button
-              className="welcome-button practice-button"
-              onClick={() => onNavigate('practice')}
-            >
+            </Link>
+            <Link to="/practice" className="welcome-button practice-button">
               <div className="button-icon">✏️</div>
               <div className="button-content">
                 <h3>題庫練習</h3>
                 <p>開始進行線上測驗練習</p>
               </div>
-            </button>
-            <button
-              className="welcome-button guide-encyclopedia-button"
-              onClick={() => onNavigate('guide')}
-            >
+            </Link>
+            <Link to="/guide" className="welcome-button guide-encyclopedia-button">
               <div className="button-icon">📚</div>
               <div className="button-content">
                 <h3>考照百科中心</h3>
                 <p>考試注意事項與準備技巧</p>
               </div>
-            </button>
+            </Link>
           </div>
         </section>
 
@@ -107,13 +95,6 @@ function WelcomePage({ onNavigate }) {
           </div>
         </section>
 
-        <div className="welcome-ad-bottom">
-          <AdBanner
-            position="horizontal"
-            adSlot="你的970x90廣告ID"
-            className="welcome-ad-banner"
-          />
-        </div>
       </header>
     </div>
   )

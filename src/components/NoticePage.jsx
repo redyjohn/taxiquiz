@@ -1,10 +1,16 @@
 import { Link } from 'react-router-dom'
+import SEOHead from './SEOHead'
 import { articles } from '../data/guideArticles'
 import './NoticePage.css'
 
 function NoticePage() {
   return (
     <div className="notice-page">
+      <SEOHead 
+        title="考照百科中心"
+        description="計程車執業登記證考照百科中心，提供考試相關資訊、準備技巧與產業分析文章。"
+        path="/guide"
+      />
       <header className="notice-header">
         <Link to="/" className="back-link">← 返回首頁</Link>
         <h1>考照百科中心</h1>
@@ -15,7 +21,7 @@ function NoticePage() {
         <div className="notice-index">
           <h2 className="index-title">文章索引</h2>
           <p className="index-description">
-            點選下方卡片，即可閱讀完整文章。每篇文章均經專業編輯團隊審核，並定期更新。
+            點選下方卡片，即可閱讀完整文章。文章內容由站長整理撰寫，並定期更新。
           </p>
           <div className="article-cards">
             {articles.map((article) => (

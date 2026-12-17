@@ -136,6 +136,7 @@
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
   min-height: 180px;
   justify-content: center;
+  text-decoration: none;
 }
 
 .welcome-button:hover {

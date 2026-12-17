@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { questionStructure } from '../data/questionStructure'
-import AdBanner from './AdBanner'
+import SEOHead from './SEOHead'
 import './HomePage.css'
 
 // 考區與包含地區的對應
@@ -245,6 +245,12 @@ function HomePage({ onStartQuiz, onBack }) {
 
   return (
     <div className="home-page">
+      <SEOHead 
+        title="題庫練習"
+        description="選擇您要練習的計程車執業登記證題目範圍，包含法規與地理兩大類別，全台 22 縣市考區題庫。"
+        path="/practice"
+        noIndex={true}
+      />
       <header className="home-header">
         {onBack && (
           <button className="back-button" onClick={onBack}>
@@ -291,14 +297,6 @@ function HomePage({ onStartQuiz, onBack }) {
         )}
       </div>
 
-      {/* 首頁底部廣告 */}
-      <div className="home-footer-ad">
-        <AdBanner 
-          position="horizontal" 
-          adSlot="你的970x90廣告ID" 
-          className="home-ad-banner"
-        />
-      </div>
     </div>
   )
 }
