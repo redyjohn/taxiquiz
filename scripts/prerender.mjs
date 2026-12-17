@@ -50,7 +50,7 @@ const staticRoutes = [
       </ul>
       <h2>題庫來源</h2>
       <p>題目主要整理自內政部警政署計程車駕駛人服務網及各地警察局公開題庫；解析由本站撰寫供學習參考。</p>
-      <p>聯絡：<a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a></p>
+      <p>聯絡：<a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a></p>
     `,
   },
   {
@@ -63,7 +63,7 @@ const staticRoutes = [
       <p>最後更新：2026年12月</p>
       <h2>Cookie 與 Google AdSense</h2>
       <p>本平台可能使用 Cookie，並使用 Google AdSense 投放廣告；Google 可能使用 Cookie 提供相關廣告。您可於 Google 廣告設定管理偏好。</p>
-      <p>聯絡：<a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a></p>
+      <p>聯絡：<a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a></p>
     `,
   },
   {
@@ -74,7 +74,7 @@ const staticRoutes = [
     content: `
       <h1>聯絡我們</h1>
       <p>題庫錯誤回報、功能建議或合作洽談，請來信：
-      <a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a></p>
+      <a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a></p>
     `,
   },
   {

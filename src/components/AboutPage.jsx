@@ -86,7 +86,7 @@ function AboutPage() {
           <h2>聯絡我們</h2>
           <p>
             如有題庫錯誤回報或建議，歡迎來信：
-            <a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a>
+            <a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>
           </p>
           <p>
             亦可前往 <Link to="/contact">聯絡我們</Link>、

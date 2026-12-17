@@ -28,8 +28,8 @@ function ContactPage() {
             <div className="contact-icon">📧</div>
             <h3>電子郵件</h3>
             <p>如有題庫錯誤回報、功能建議或任何問題，歡迎來信：</p>
-            <a href="mailto:feworking1008@gmail.com" className="contact-email">
-              feworking1008@gmail.com
+            <a href="mailto:redyjohn1008@gmail.com" className="contact-email">
+              redyjohn1008@gmail.com
             </a>
           </div>
         </section>

@@ -86,7 +86,7 @@ function PrivacyPolicy() {
           <h2>六、聯絡我們</h2>
           <p>
             若您對本隱私權聲明有任何疑問，歡迎來信：
-            <a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a>
+            <a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>
           </p>
         </section>
       </div>
