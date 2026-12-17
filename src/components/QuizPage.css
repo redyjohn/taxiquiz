@@ -421,5 +421,50 @@
   }
 }
 
+.option-button.correct {
+  border-color: #7CFC9A;
+  background: rgba(124, 252, 154, 0.12);
+}
+
+.option-button.incorrect {
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.12);
+}
+
+.answer-feedback {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.feedback-ok {
+  color: #7CFC9A;
+  font-weight: 600;
+}
+
+.feedback-bad {
+  color: #ff8a8a;
+  font-weight: 600;
+}
+
+.explanation-box {
+  margin-top: 0.75rem;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  line-height: 1.7;
+  color: #e0e0e0;
+}
+
+.explanation-box p {
+  margin: 0.4rem 0 0;
+}
+
+.explanation-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  color: #888;
+}
+
 
 

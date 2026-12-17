@@ -43,7 +43,7 @@ function WelcomePage({ onNavigate }) {
             本系統收錄 2026 年全台 22 個縣市的最新題庫，包含法規選擇題 293 題、是非題 284 題，以及各考區數千題地理環境題目。透過模擬測驗與即時答題反饋，我們協助司機大哥精準掌握考試重點，大幅提升一次考取機率，縮短進入執業市場的等待期。
           </p>
           <p>
-            使用前請至「內政部警政署計程車駕駛人服務網」下載最新題庫核對，如有錯誤歡迎來信：<a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a>，祝大家金榜題名。
+            使用前請至「內政部警政署計程車駕駛人服務網」下載最新題庫核對，如有錯誤歡迎來信：<a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>，祝大家金榜題名。
           </p>
 
           <p className="guide-cta">準備好了嗎？請在下方選擇您的考區開始練習</p>
@@ -72,6 +72,13 @@ function WelcomePage({ onNavigate }) {
               <div className="button-content">
                 <h3>考照百科中心</h3>
                 <p>考試注意事項與準備技巧</p>
+              </div>
+            </Link>
+            <Link to="/study" className="welcome-button guide-button">
+              <div className="button-icon">📝</div>
+              <div className="button-content">
+                <h3>題庫解析專區</h3>
+                <p>題目、答案與學習解析導讀</p>
               </div>
             </Link>
           </div>

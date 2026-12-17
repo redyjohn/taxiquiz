@@ -2,16 +2,26 @@
  * 考照百科中心 - 文章資料
  * 語意化 URL slug 對應表
  */
+import { newArticles } from './newGuideArticles.js'
+
 export const articleSlugs = {
   'how-to-pass': 1,
   'driver-qualifications': 2,
   'professional-license': 3,
   'business-registration': 4,
   'income-analysis': 5,
-  'uber-comparison': 6
+  'uber-comparison': 6,
+  'application-process': 7,
+  'study-with-this-site': 8,
+  'common-traps': 9,
+  'geography-study-tips': 10,
+  'exam-day-checklist': 11,
+  'after-passing': 12,
+  'faq': 13,
+  'taxi-vs-ridehail-rules': 14,
 }
 
-export const articles = [
+const baseArticles = [
   {
     id: 1,
     slug: 'how-to-pass',
@@ -493,9 +503,11 @@ export const articles = [
         ]
       }
     ],
-    relatedSlugs: ['how-to-pass', 'driver-qualifications', 'professional-license', 'business-registration', 'income-analysis']
+    relatedSlugs: ['how-to-pass', 'driver-qualifications', 'professional-license', 'business-registration', 'income-analysis', 'taxi-vs-ridehail-rules']
   }
 ]
+
+export const articles = [...baseArticles, ...newArticles]
 
 export const getArticleBySlug = (slug) => articles.find((a) => a.slug === slug)
 export const getArticleTitleBySlug = (slug) => getArticleBySlug(slug)?.title ?? slug

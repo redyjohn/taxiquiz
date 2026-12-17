@@ -9,10 +9,11 @@ function Header() {
   const navLinks = [
     { path: '/', label: '首頁' },
     { path: '/practice', label: '題庫練習' },
+    { path: '/study', label: '題庫解析' },
     { path: '/guide', label: '考照百科' },
+    { path: '/notebook', label: '錯題本' },
     { path: '/about', label: '關於我們' },
     { path: '/contact', label: '聯絡我們' },
-    { path: '/privacy', label: '隱私權聲明' },
   ]
 
   const isActive = (path) => {

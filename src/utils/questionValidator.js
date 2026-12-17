@@ -108,7 +108,8 @@ export function convertMultipleChoiceFormat(question) {
       id: question.id,
       question: question.question,
       options: optionsArray,
-      correctAnswer: correctAnswerIndex
+      correctAnswer: correctAnswerIndex,
+      ...(question.explanation ? { explanation: question.explanation } : {})
     }
   }
   
@@ -129,7 +130,8 @@ export function convertTrueOrFalseFormat(questions) {
         id: q.id,
         question: q.question,
         options: ["是", "否"],
-        correctAnswer: q.correct_answer === true ? 0 : 1
+        correctAnswer: q.correct_answer === true ? 0 : 1,
+        ...(q.explanation ? { explanation: q.explanation } : {})
       }
     }
     // 已經是正確格式

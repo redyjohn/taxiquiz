@@ -90,7 +90,7 @@ function TermsPage() {
           <h2>七、聯絡方式</h2>
           <p>
             若您對本使用條款有任何疑問，歡迎來信：
-            <a href="mailto:feworking1008@gmail.com">feworking1008@gmail.com</a>
+            <a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>
           </p>
         </section>
       </div>

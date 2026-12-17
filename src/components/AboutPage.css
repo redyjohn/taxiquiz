@@ -34,6 +34,21 @@
   margin: 0;
 }
 
+.cert-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.cert-list li {
+  padding: 0.55rem 0.75rem;
+  margin-bottom: 0.4rem;
+  background: rgba(255, 184, 0, 0.08);
+  border-left: 3px solid #FFB800;
+  border-radius: 4px;
+  line-height: 1.5;
+}
+
 .about-content {
   max-width: 800px;
   margin: 0 auto;
