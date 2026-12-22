@@ -202,15 +202,13 @@ function applyRouteMeta(html, route) {
     else html = html.replace('</head>', `    ${tag}\n  </head>`)
   }
 
-  if (route.noIndex) {
-    if (/<meta\s+name=["']robots["'][^>]*>/i.test(html)) {
-      html = html.replace(
-        /<meta\s+name=["']robots["'][^>]*>/i,
-        '<meta name="robots" content="noindex, follow" />'
-      )
-    } else {
-      html = html.replace('</head>', '    <meta name="robots" content="noindex, follow" />\n  </head>')
-    }
+  const robotsTag = route.noIndex
+    ? '<meta name="robots" content="noindex, follow" data-rh="true" />'
+    : '<meta name="robots" content="index, follow" data-rh="true" />'
+  if (/<meta\s+name=["']robots["'][^>]*>/i.test(html)) {
+    html = html.replace(/<meta\s+name=["']robots["'][^>]*>/i, robotsTag)
+  } else {
+    html = html.replace('</head>', `    ${robotsTag}\n  </head>`)
   }
 
   return html
