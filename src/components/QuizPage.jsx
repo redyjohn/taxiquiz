@@ -363,7 +363,6 @@ function QuizPage({ quizConfig, onBack }) {
                   <p>{currentQuestion.explanation}</p>
                 </div>
               )}
-              <p className="explanation-note">解析由本站整理供學習參考，正式以官方題庫為準。</p>
             </div>
           )}
         </div>

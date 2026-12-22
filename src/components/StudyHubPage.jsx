@@ -16,16 +16,16 @@ function StudyHubPage() {
   return (
     <div className="study-page">
       <SEOHead
-        title="題庫解析專區"
-        description="計程車執業登記證法規與地理題庫解析專區，每題含正確答案與學習解析，適合考前複習。"
+        title="題庫導讀專區"
+        description="計程車執業登記證法規與地理題庫導讀專區，每題含題目與正確答案，適合考前複習。"
         path="/study"
       />
       <header className="study-header">
         <Link to="/" className="back-link">← 返回首頁</Link>
-        <h1>題庫解析專區</h1>
+        <h1>題庫導讀專區</h1>
         <p className="study-lead">
-          將題庫拆成每頁約 {STUDY_CHUNK_SIZE} 題的導讀頁，含題目、正確答案與解析，方便搜尋引擎與考生瀏覽。
-          解析由本站整理供學習參考，正式仍以官方題庫與警察／監理機關公告為準。
+          將題庫拆成每頁約 {STUDY_CHUNK_SIZE} 題的導讀頁，含題目與正確答案，方便搜尋引擎與考生瀏覽。
+          正式仍以官方題庫與警察／監理機關公告為準。
         </p>
       </header>
 

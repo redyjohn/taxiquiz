@@ -51,7 +51,7 @@ function StudyChunkPage() {
     return (
       <div className="study-page">
         <SEOHead title="找不到題庫" noIndex />
-        <p>找不到此題庫。<Link to="/study">返回解析專區</Link></p>
+        <p>找不到此題庫。<Link to="/study">返回導讀專區</Link></p>
       </div>
     )
   }
@@ -59,7 +59,7 @@ function StudyChunkPage() {
   const totalPages = Math.max(1, Math.ceil(total / STUDY_CHUNK_SIZE))
   const { start, end } = getChunkRange(pageNum, total || 1)
   const title = `${bank.title}（第 ${pageNum} 頁）`
-  const description = `${bank.description} 第 ${start}-${end} 題，含正確答案與解析。`
+  const description = `${bank.description} 第 ${start}-${end} 題，含題目與正確答案。`
 
   return (
     <div className="study-page">
@@ -69,13 +69,13 @@ function StudyChunkPage() {
         path={`/study/${bank.id}/${pageNum}`}
       />
       <header className="study-header">
-        <Link to="/study" className="back-link">← 返回解析專區</Link>
+        <Link to="/study" className="back-link">← 返回導讀專區</Link>
         <h1>{bank.title}</h1>
         <p className="study-lead">
           第 {pageNum} / {totalPages || '…'} 頁（題號 {start}-{end || '…'}）
         </p>
         <p className="study-disclaimer">
-          解析由本站整理供學習參考，正式以官方題庫與警察／監理機關公告為準。
+          本頁列出題目與正確答案，正式以官方題庫與警察／監理機關公告為準。
         </p>
       </header>
 

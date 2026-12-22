@@ -10,8 +10,8 @@ export const studyBanks = [
     type: '選擇題',
     region: '',
     path: '/data/Regulations/ReguMultChoice.json',
-    title: '法規選擇題解析',
-    description: '計程車執業登記證法規選擇題，含正確答案與學習解析。',
+    title: '法規選擇題',
+    description: '計程車執業登記證法規選擇題，含題目與正確答案。',
   },
   {
     id: 'regulations-tf',
@@ -19,8 +19,8 @@ export const studyBanks = [
     type: '是非題',
     region: '',
     path: '/data/Regulations/ReguTuOrFalse.json',
-    title: '法規是非題解析',
-    description: '計程車執業登記證法規是非題，含正確答案與學習解析。',
+    title: '法規是非題',
+    description: '計程車執業登記證法規是非題，含題目與正確答案。',
   },
   {
     id: 'taipei-mc',
@@ -28,8 +28,8 @@ export const studyBanks = [
     type: '選擇題',
     region: '臺北市',
     path: '/data/Geography/MultipleChoice/TaipeiMultiple.json',
-    title: '臺北市地理選擇題解析',
-    description: '臺北市計程車地理環境選擇題，含正確答案與學習解析。',
+    title: '臺北市地理選擇題',
+    description: '臺北市計程車地理環境選擇題，含題目與正確答案。',
   },
   {
     id: 'taichung-mc',
@@ -37,8 +37,8 @@ export const studyBanks = [
     type: '選擇題',
     region: '台中',
     path: '/data/Geography/MultipleChoice/TaichungMultiple.json',
-    title: '台中地理選擇題解析',
-    description: '台中地區計程車地理環境選擇題，含正確答案與學習解析。',
+    title: '台中地理選擇題',
+    description: '台中地區計程車地理環境選擇題，含題目與正確答案。',
   },
   {
     id: 'taipei-tf',
@@ -46,8 +46,8 @@ export const studyBanks = [
     type: '是非題',
     region: '臺北市',
     path: '/data/Geography/TrueOrFalse/TaipeiTF.json',
-    title: '臺北市地理是非題解析',
-    description: '臺北市計程車地理環境是非題，含正確答案與學習解析。',
+    title: '臺北市地理是非題',
+    description: '臺北市計程車地理環境是非題，含題目與正確答案。',
   },
 ]
 

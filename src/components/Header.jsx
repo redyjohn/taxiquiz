@@ -9,7 +9,7 @@ function Header() {
   const navLinks = [
     { path: '/', label: '首頁' },
     { path: '/practice', label: '題庫練習' },
-    { path: '/study', label: '題庫解析' },
+    { path: '/study', label: '題庫導讀' },
     { path: '/guide', label: '考照百科' },
     { path: '/notebook', label: '錯題本' },
     { path: '/about', label: '關於我們' },

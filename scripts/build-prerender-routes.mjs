@@ -1,5 +1,5 @@
 /**
- * 產生 prerender 用的路由清單（含題庫解析分頁與新文章）
+ * 產生 prerender 用的路由清單（含題庫導讀分頁與新文章）
  * 由 prerender.mjs 匯入使用
  */
 import fs from 'fs'
@@ -14,36 +14,36 @@ const CHUNK = 25
 const studyBanks = [
   {
     id: 'regulations-mc',
-    title: '法規選擇題解析',
-    description: '計程車執業登記證法規選擇題，含正確答案與學習解析。',
+    title: '法規選擇題',
+    description: '計程車執業登記證法規選擇題，含題目與正確答案。',
     file: 'public/data/Regulations/ReguMultChoice.json',
     answerMode: '1-based',
   },
   {
     id: 'regulations-tf',
-    title: '法規是非題解析',
-    description: '計程車執業登記證法規是非題，含正確答案與學習解析。',
+    title: '法規是非題',
+    description: '計程車執業登記證法規是非題，含題目與正確答案。',
     file: 'public/data/Regulations/ReguTuOrFalse.json',
     answerMode: 'boolean',
   },
   {
     id: 'taipei-mc',
-    title: '臺北市地理選擇題解析',
-    description: '臺北市計程車地理環境選擇題，含正確答案與學習解析。',
+    title: '臺北市地理選擇題',
+    description: '臺北市計程車地理環境選擇題，含題目與正確答案。',
     file: 'public/data/Geography/MultipleChoice/TaipeiMultiple.json',
     answerMode: '0-based',
   },
   {
     id: 'taichung-mc',
-    title: '台中地理選擇題解析',
-    description: '台中地區計程車地理環境選擇題，含正確答案與學習解析。',
+    title: '台中地理選擇題',
+    description: '台中地區計程車地理環境選擇題，含題目與正確答案。',
     file: 'public/data/Geography/MultipleChoice/TaichungMultiple.json',
     answerMode: '0-based',
   },
   {
     id: 'taipei-tf',
-    title: '臺北市地理是非題解析',
-    description: '臺北市計程車地理環境是非題，含正確答案與學習解析。',
+    title: '臺北市地理是非題',
+    description: '臺北市計程車地理環境是非題，含題目與正確答案。',
     file: 'public/data/Geography/TrueOrFalse/TaipeiTF.json',
     answerMode: '0-based',
   },
@@ -110,11 +110,11 @@ export async function buildRoutes() {
   routes.push({
     path: '/study',
     outputPath: 'study/index.html',
-    title: '題庫解析專區 - 計程車執業登記證題庫練習',
-    description: '計程車執業登記證法規與地理題庫解析專區，每題含正確答案與學習解析。',
+    title: '題庫導讀專區 - 計程車執業登記證題庫練習',
+    description: '計程車執業登記證法規與地理題庫導讀專區，每題含題目與正確答案。',
     content: `
-      <h1>題庫解析專區</h1>
-      <p>將題庫拆成每頁約 ${CHUNK} 題的導讀頁，含題目、正確答案與解析。解析由本站整理供學習參考，正式以官方題庫與警察／監理機關公告為準。</p>
+      <h1>題庫導讀專區</h1>
+      <p>將題庫拆成每頁約 ${CHUNK} 題的導讀頁，含題目與正確答案，方便搜尋引擎與考生瀏覽。正式仍以官方題庫與警察／監理機關公告為準。</p>
       ${bankLinks}
       <nav>
         <a href="/practice">題庫練習</a>
@@ -140,7 +140,7 @@ export async function buildRoutes() {
         description: `${bank.description} 第 ${start}-${end} 題。`,
         content: `
           <h1>${bank.title}</h1>
-          <p>第 ${p} / ${pages} 頁（題號 ${start}-${end}）。解析由本站整理供學習參考，正式以官方題庫為準。</p>
+          <p>第 ${p} / ${pages} 頁（題號 ${start}-${end}）。本頁列出題目與正確答案，正式以官方題庫為準。</p>
           ${body}
           <nav>
             ${p > 1 ? `<a href="/study/${bank.id}/${p - 1}">上一頁</a>` : ''}
@@ -171,7 +171,7 @@ export async function buildRoutes() {
         <h1>${article.title}</h1>
         <p>最後更新：${article.lastUpdated}</p>
         ${sections}
-        <p><a href="/guide">返回考照百科中心</a> · <a href="/study">題庫解析專區</a></p>
+        <p><a href="/guide">返回考照百科中心</a> · <a href="/study">題庫導讀專區</a></p>
       `,
     })
   }
@@ -187,7 +187,7 @@ export async function buildRoutes() {
       <ul>
         ${articles.map((a) => `<li><a href="/guide/${a.slug}">${a.title}</a> — ${a.excerpt}</li>`).join('\n')}
       </ul>
-      <p><a href="/study">題庫解析專區</a></p>
+      <p><a href="/study">題庫導讀專區</a></p>
     `,
   })
 
