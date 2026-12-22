@@ -276,9 +276,8 @@ function HomePage({ onStartQuiz, onBack }) {
     <div className="home-page">
       <SEOHead 
         title="題庫練習"
-        description="選擇您要練習的計程車執業登記證題目範圍，包含法規與地理兩大類別，全台 22 縣市考區題庫。"
+        description="選擇您要練習的計程車執業登記證題目範圍，包含法規與地理兩大類別，全台 22 縣市考區題庫。可進行分段練習或計時模考。"
         path="/practice"
-        noIndex={true}
       />
       <header className="home-header">
         {onBack && (

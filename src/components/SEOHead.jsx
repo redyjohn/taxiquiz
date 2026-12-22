@@ -25,7 +25,7 @@ function SEOHead({
       <meta name="description" content={fullDescription} />
       <link rel="canonical" href={canonicalUrl} />
       
-      {noIndex && <meta name="robots" content="noindex, nofollow" />}
+      <meta name="robots" content={noIndex ? 'noindex, follow' : 'index, follow'} />
       
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={fullDescription} />

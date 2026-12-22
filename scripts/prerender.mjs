@@ -91,9 +91,20 @@ const staticRoutes = [
     path: '/practice',
     outputPath: 'practice/index.html',
     title: '題庫練習 - 計程車執業登記證題庫練習',
-    description: '選擇題庫範圍開始練習或計時模考。',
-    noIndex: true,
-    content: `<h1>題庫練習</h1><p>請選擇法規或地理類別開始練習。亦可前往<a href="/study">題庫解析專區</a>。</p>`,
+    description: '選擇計程車執業登記證法規或地理題庫範圍，開始分段練習或計時模考。',
+    content: `
+      <h1>計程車執業登記證題庫練習</h1>
+      <p>本頁提供法規與地理題庫的線上練習。先選擇類別，再依考區、縣市、題型與題號範圍開始作答；也可直接進行法規 50 題計時模考。</p>
+      <h2>可以練習的內容</h2>
+      <ul>
+        <li>法規選擇題與是非題：涵蓋執業相關交通法令與計程車管理規定。</li>
+        <li>地理選擇題與是非題：依報考考區選擇縣市後練習地方街道、機關與地標。</li>
+        <li>計時模考：依正式測驗節奏抽題，方便檢查答題速度與正確率。</li>
+      </ul>
+      <h2>建議練習方式</h2>
+      <p>第一次使用可先從法規題開始，熟悉題型後再練報考縣市的地理題。若想先閱讀題目、答案與解析，可前往 <a href="/study">題庫解析專區</a>；考照流程與資格說明請見 <a href="/guide">考照百科中心</a>。</p>
+      <p><a href="/study">前往題庫解析專區</a> · <a href="/guide">前往考照百科中心</a></p>
+    `,
   },
   {
     path: '/read',
@@ -195,10 +206,10 @@ function applyRouteMeta(html, route) {
     if (/<meta\s+name=["']robots["'][^>]*>/i.test(html)) {
       html = html.replace(
         /<meta\s+name=["']robots["'][^>]*>/i,
-        '<meta name="robots" content="noindex, nofollow" />'
+        '<meta name="robots" content="noindex, follow" />'
       )
     } else {
-      html = html.replace('</head>', '    <meta name="robots" content="noindex, nofollow" />\n  </head>')
+      html = html.replace('</head>', '    <meta name="robots" content="noindex, follow" />\n  </head>')
     }
   }
 
