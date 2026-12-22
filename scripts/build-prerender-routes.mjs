@@ -5,6 +5,7 @@
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
+import { REVIEWED_STUDY_PAGES } from '../src/data/reviewedStudyPages.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const root = path.resolve(__dirname, '..')
@@ -138,6 +139,7 @@ export async function buildRoutes() {
         outputPath: `study/${bank.id}/${p}/index.html`,
         title: `${bank.title}（第 ${p} 頁） - 計程車執業登記證題庫練習`,
         description: `${bank.description} 第 ${start}-${end} 題。`,
+        noIndex: !REVIEWED_STUDY_PAGES.includes(`${bank.id}/${p}`),
         content: `
           <h1>${bank.title}</h1>
           <p>第 ${p} / ${pages} 頁（題號 ${start}-${end}）。本頁列出題目與正確答案，正式以官方題庫為準。</p>

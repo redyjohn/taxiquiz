@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import SEOHead from './SEOHead'
 import { getStudyBank, STUDY_CHUNK_SIZE, getChunkRange } from '../data/studyBanks'
+import { REVIEWED_STUDY_PAGES } from '../data/reviewedStudyPages'
 import { loadQuestionBank } from '../utils/questionLoader'
 import './StudyPages.css'
 
@@ -60,6 +61,7 @@ function StudyChunkPage() {
   const { start, end } = getChunkRange(pageNum, total || 1)
   const title = `${bank.title}（第 ${pageNum} 頁）`
   const description = `${bank.description} 第 ${start}-${end} 題，含題目與正確答案。`
+  const noIndex = !REVIEWED_STUDY_PAGES.includes(`${bank.id}/${pageNum}`)
 
   return (
     <div className="study-page">
@@ -67,6 +69,7 @@ function StudyChunkPage() {
         title={title}
         description={description}
         path={`/study/${bank.id}/${pageNum}`}
+        noIndex={noIndex}
       />
       <header className="study-header">
         <Link to="/study" className="back-link">← 返回導讀專區</Link>
@@ -75,7 +78,7 @@ function StudyChunkPage() {
           第 {pageNum} / {totalPages || '…'} 頁（題號 {start}-{end || '…'}）
         </p>
         <p className="study-disclaimer">
-          本頁列出題目與正確答案，正式以官方題庫與警察／監理機關公告為準。
+          本頁列出題目與正確答案；已核對的題目另附解析。正式以官方題庫與警察／監理機關公告為準。
         </p>
       </header>
 

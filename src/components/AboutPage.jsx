@@ -2,25 +2,12 @@ import { Link } from 'react-router-dom'
 import SEOHead from './SEOHead'
 import './AboutPage.css'
 
-const CERTIFICATIONS = [
-  { issuer: '台灣神秘客服務稽核管理協會', name: 'CSIM服務稽核管理師' },
-  { issuer: '法約爾國際認證機構', name: 'CSIM服務稽核管理師' },
-  { issuer: '台灣永續旅行協會', name: '國際永續旅遊標準及管理人才結業' },
-  { issuer: 'SGS', name: 'ISO14064-1:2018內部稽核員' },
-  { issuer: '考試院', name: '外語領隊證（英語）' },
-  { issuer: '考試院', name: '華語導遊證' },
-  { issuer: '中華民國產物保險商業同業公會', name: '人身保險業務員' },
-  { issuer: '中華民國產物保險商業同業公會', name: '財產保險業務員' },
-  { issuer: '教育部國民及學前教育署', name: '全民國防與反毒教育專業講師' },
-  { issuer: '全方位探索顧問公司', name: '探索體驗教育引導員' },
-]
-
 function AboutPage() {
   return (
     <div className="about-page">
       <SEOHead
         title="關於我們"
-        description="計程車執業登記證題庫練習平台簡介：站長「考照達人」、題庫來源、內容更新方式與聯絡資訊。"
+        description="計程車執業登記證題庫練習平台簡介：題庫來源、核對日期、勘誤方式與聯絡資訊。"
         path="/about"
       />
       <header className="about-header">
@@ -40,30 +27,48 @@ function AboutPage() {
         <section>
           <h2>站長簡介：考照達人</h2>
           <p>
-            站長以「考照達人」自居，長年累積多項證照考試經驗，擅長把龐雜法規與實務重點整理成可重複練習的題庫流程。
+            站長以「考照達人」自居，把法規與實務重點整理成可重複練習的題庫流程。
             本站即是把這套備考方法公開分享，讓更多人能用較少時間掌握考試重點。
           </p>
-          <p>目前持有／修習之相關證照與結業證明如下（發行單位 – 證照名稱）：</p>
-          <ul className="cert-list">
-            {CERTIFICATIONS.map((c) => (
-              <li key={`${c.issuer}-${c.name}`}>
-                <strong>{c.issuer}</strong> – {c.name}
-              </li>
-            ))}
-          </ul>
+        </section>
+
+        <section>
+          <h2>題庫來源</h2>
+          <p>
+            題目主要整理自內政部警政署「計程車駕駛人服務網」及各地警察局公開題庫。本站非官方網站，正式題目與答案以官方題庫及警察、監理機關公告為準。
+          </p>
+          <p>
+            服務網：
+            <a href="https://tx3.npa.gov.tw" target="_blank" rel="noreferrer">https://tx3.npa.gov.tw</a>
+          </p>
+        </section>
+
+        <section>
+          <h2>核對日期</h2>
+          <p>
+            最近一次核對日期為 2026 年 12 月 22 日。當日已對照現行法條，完成法規選擇題導讀第 1 頁至第 12 頁（題號 1 至 293），以及法規是非題導讀第 1 頁至第 12 頁（題號 1 至 284）的解析。考照百科中的基本工資、計程車營運調查與規費資料亦已更新。題庫答案與現行法規或現行機關名稱不一致時，解析會註明。地理導讀頁依題庫列出題目與正確答案。
+          </p>
+        </section>
+
+        <section>
+          <h2>勘誤方式</h2>
+          <p>
+            若發現題目、答案、解析或文章資料有誤，請來信
+            <a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>
+            ，或使用
+            <Link to="/contact">聯絡我們</Link>
+            頁面。來信請附上頁面網址、題號或段落、您認為正確的內容，以及可核對的官方來源。核對後會更新該頁，並在關於我們寫明最近核對日期。
+          </p>
         </section>
 
         <section>
           <h2>內容如何編纂與更新</h2>
           <ul>
             <li>
-              <strong>題庫來源：</strong>題目主要整理自內政部警政署「計程車駕駛人服務網」及各地警察局公開題庫；本站非官方網站。
+              <strong>文章內容：</strong>考照百科文章依公開規定與官方統計整理，並附來源連結。規定與數字可能調整，報考前請再向警察或監理機關確認。
             </li>
             <li>
-              <strong>文章內容：</strong>考照百科文章依公開規定與實務備考經驗整理，不保證即時性，請於報考前向警察／監理機關確認。
-            </li>
-            <li>
-              <strong>更新方式：</strong>題庫或規定異動時，站長會依公開資料更新；歡迎來信回報錯誤。
+              <strong>更新方式：</strong>題庫、法條或官方統計異動時，會依公開資料更新已核對頁面。
             </li>
           </ul>
         </section>
@@ -74,7 +79,7 @@ function AboutPage() {
             <li><strong>完整題庫涵蓋：</strong>法規與地理兩大類別，並持續補齊縣市題庫</li>
             <li><strong>多元練習模式：</strong>選擇題、是非題、模擬測驗、計時模考</li>
             <li><strong>即時反饋：</strong>答題後立即顯示正確答案</li>
-            <li><strong>題庫導讀專區：</strong>可索引的靜態導讀頁，列出題目與正確答案，方便複習</li>
+            <li><strong>題庫導讀專區：</strong>導讀頁列出題目與正確答案；已核對頁面另附解析，方便複習</li>
             <li><strong>錯題本與進度：</strong>本機儲存錯題與正確率統計</li>
           </ul>
         </section>

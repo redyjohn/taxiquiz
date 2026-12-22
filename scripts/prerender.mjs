@@ -1,11 +1,18 @@
 import fs from 'fs'
 import path from 'path'
-import { fileURLToPath } from 'url'
+import { fileURLToPath, pathToFileURL } from 'url'
 import { buildRoutes, BASE_URL } from './build-prerender-routes.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const distDir = path.resolve(__dirname, '../dist')
 const templatePath = path.join(distDir, 'index.html')
+const ssrEntryPath = path.join(distDir, 'server', 'entry-server.js')
+
+const SSR_PATHS = new Set(['/', '/about', '/privacy', '/terms', '/contact', '/guide'])
+
+function shouldRenderWithReact(routePath) {
+  return SSR_PATHS.has(routePath) || routePath.startsWith('/guide/')
+}
 
 const staticRoutes = [
   {
@@ -168,20 +175,20 @@ function applyRouteMeta(html, route) {
   if (/<meta\s+name=["']description["'][^>]*>/i.test(html)) {
     html = html.replace(
       /<meta\s+name=["']description["'][^>]*>/i,
-      `<meta name="description" content="${description}" />`
+      `<meta name="description" content="${description}" data-rh="true" />`
     )
   } else {
-    html = html.replace('</head>', `    <meta name="description" content="${description}" />\n  </head>`)
+    html = html.replace('</head>', `    <meta name="description" content="${description}" data-rh="true" />\n  </head>`)
   }
 
   if (canonicalUrl) {
     if (/<link\s+rel=["']canonical["'][^>]*>/i.test(html)) {
       html = html.replace(
         /<link\s+rel=["']canonical["'][^>]*>/i,
-        `<link rel="canonical" href="${canonicalUrl}" />`
+        `<link rel="canonical" href="${canonicalUrl}" data-rh="true" />`
       )
     } else {
-      html = html.replace('</head>', `    <link rel="canonical" href="${canonicalUrl}" />\n  </head>`)
+      html = html.replace('</head>', `    <link rel="canonical" href="${canonicalUrl}" data-rh="true" />\n  </head>`)
     }
   } else {
     html = html.replace(/<link\s+rel=["']canonical["'][^>]*>\s*/i, '')
@@ -214,9 +221,11 @@ function applyRouteMeta(html, route) {
   return html
 }
 
-function writeRoute(template, route) {
+function writeRoute(template, route, renderApp) {
   let html = applyRouteMeta(template, route)
-  const ssrContent = `
+  const ssrContent = shouldRenderWithReact(route.path)
+    ? `<div id="root">${renderApp(route.path)}</div>`
+    : `
       <div id="root">
         <div class="App">
           <div class="ssr-content" style="max-width: 900px; margin: 0 auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7;">
@@ -257,17 +266,23 @@ async function prerender() {
     process.exit(1)
   }
 
+  if (!fs.existsSync(ssrEntryPath)) {
+    console.error('SSR bundle not found at', ssrEntryPath)
+    process.exit(1)
+  }
+
+  const { render } = await import(pathToFileURL(ssrEntryPath).href)
   const template = fs.readFileSync(templatePath, 'utf-8')
   const { routes: dynamicRoutes } = await buildRoutes()
 
   for (const route of staticRoutes) {
     console.log(`Prerendering ${route.path}...`)
-    writeRoute(template, route)
+    writeRoute(template, route, render)
   }
 
   for (const route of dynamicRoutes) {
     console.log(`Prerendering ${route.path}...`)
-    writeRoute(template, route)
+    writeRoute(template, route, render)
   }
 
   writeSitemap(dynamicRoutes)

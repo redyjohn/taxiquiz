@@ -86,7 +86,7 @@ function WelcomePage({ onNavigate }) {
 
         <section className="guides-section">
           <h2>新手攻略</h2>
-          <p className="guides-desc">精選考照百科中心 6 篇文章，協助您掌握考情與準備技巧</p>
+          <p className="guides-desc">考照百科中心共 {allArticles.length} 篇文章，協助您掌握考情與準備技巧</p>
           <div className="guide-cards">
             {allArticles.map((article) => (
               <Link
