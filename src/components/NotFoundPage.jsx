@@ -15,10 +15,10 @@ function NotFoundPage() {
         <h1>找不到此頁面</h1>
         <p>抱歉，您要找的頁面不存在或已被移除。</p>
         <div className="not-found-actions">
-          <Link to="/" className="home-button">
+          <Link to="/" className="home-button ui-btn ui-btn-primary">
             返回首頁
           </Link>
-          <Link to="/guide" className="guide-button">
+          <Link to="/guide" className="guide-button ui-btn ui-btn-secondary">
             瀏覽考照百科
           </Link>
         </div>

@@ -1,5 +1,5 @@
 .app-footer {
-  background: linear-gradient(135deg, #0d0d1a 0%, #1a1a2e 100%);
+  background: var(--color-surface);
   padding: 1.5rem 1rem;
   text-align: center;
   border-top: 1px solid rgba(255, 184, 0, 0.2);
@@ -20,7 +20,7 @@
 }
 
 .footer-links a {
-  color: #00D4FF;
+  color: var(--color-primary);
   text-decoration: none;
   font-size: 0.9rem;
   transition: color 0.2s ease;

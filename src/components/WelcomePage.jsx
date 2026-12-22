@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import SEOHead from './SEOHead'
 import { getAllArticlesWithSummary } from '../data/guideArticles'
+import UiIcon from './UiIcon'
 import './WelcomePage.css'
 
 function WelcomePage({ onNavigate }) {
@@ -54,31 +55,31 @@ function WelcomePage({ onNavigate }) {
           <h2>立即開始線上模擬測驗</h2>
           <div className="welcome-buttons">
             <Link to="/read" className="welcome-button guide-button">
-              <div className="button-icon">📖</div>
+              <div className="button-icon"><UiIcon name="book" /></div>
               <div className="button-content">
-                <h3>題庫導讀</h3>
-                <p>了解題庫結構與使用說明</p>
+                <h3>題庫完整導讀</h3>
+                <p>一次瀏覽完整題目與正確答案</p>
               </div>
             </Link>
             <Link to="/practice" className="welcome-button practice-button">
-              <div className="button-icon">✏️</div>
+              <div className="button-icon"><UiIcon name="practice" /></div>
               <div className="button-content">
                 <h3>題庫練習</h3>
                 <p>開始進行線上測驗練習</p>
               </div>
             </Link>
             <Link to="/guide" className="welcome-button guide-encyclopedia-button">
-              <div className="button-icon">📚</div>
+              <div className="button-icon"><UiIcon name="library" /></div>
               <div className="button-content">
                 <h3>考照百科中心</h3>
                 <p>考試注意事項與準備技巧</p>
               </div>
             </Link>
             <Link to="/study" className="welcome-button guide-button">
-              <div className="button-icon">📝</div>
+              <div className="button-icon"><UiIcon name="notes" /></div>
               <div className="button-content">
-                <h3>題庫導讀專區</h3>
-                <p>題目與正確答案導讀</p>
+                <h3>題庫分段導讀</h3>
+                <p>分頁閱讀題目與正確答案</p>
               </div>
             </Link>
           </div>

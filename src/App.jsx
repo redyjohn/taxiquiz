@@ -18,6 +18,7 @@ import WrongNotebookPage from './components/WrongNotebookPage'
 import ProgressPage from './components/ProgressPage'
 import Footer from './components/Footer'
 import './App.css'
+import './styles/ui.css'
 
 function App() {
   const navigate = useNavigate()

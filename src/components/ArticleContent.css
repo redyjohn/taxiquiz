@@ -87,6 +87,15 @@
   color: #E2E8F0;
 }
 
+.article-para .explanation-source {
+  display: block;
+  margin: 0.2rem 0 0.75rem;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #9aa8b5;
+  word-break: break-all;
+}
+
 .related-reading ul {
   list-style: none;
   padding: 0;
@@ -98,13 +107,13 @@
 }
 
 .related-reading a {
-  color: #60A5FA;
+  color: var(--color-primary);
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .related-reading a:hover {
-  color: #93C5FD;
+  color: var(--color-primary-hover);
   text-decoration: underline;
 }
 

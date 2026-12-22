@@ -75,12 +75,12 @@
 }
 
 .privacy-content a {
-  color: #60A5FA;
+  color: var(--color-primary);
   text-decoration: underline;
 }
 
 .privacy-content a:hover {
-  color: #93C5FD;
+  color: var(--color-primary-hover);
 }
 
 @media (max-width: 768px) {

@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { loadQuestionBank } from '../utils/questionLoader'
 import { getQuestionBankPath, questionStructure } from '../data/questionStructure'
 import SEOHead from './SEOHead'
+import ExplanationBody from './ExplanationBody'
 import './GuidePage.css'
 
 // 考區與包含地區的對應
@@ -148,6 +149,7 @@ function GuidePage({ onBack }) {
     }
 
     const displayTitle = selectedCategory === '法規' ? '法規' : selectedRegion
+    const showExplanations = selectedCategory === '法規'
 
     return (
       <div className="questions-table-container">
@@ -156,13 +158,14 @@ function GuidePage({ onBack }) {
           <span className="question-count">（共 {questions.length} 題）</span>
         </h3>
         <div className="table-wrapper">
-          <table className="questions-table">
+          <table className={`questions-table${showExplanations ? ' has-explanations' : ''}`}>
             <thead>
               <tr>
                 <th className="col-id">題號</th>
                 <th className="col-question">題目</th>
                 <th className="col-options">選項</th>
                 <th className="col-answer">正確答案</th>
+                {showExplanations && <th className="col-explanation">解析</th>}
               </tr>
             </thead>
             <tbody>
@@ -184,6 +187,15 @@ function GuidePage({ onBack }) {
                       </span>
                     )}
                   </td>
+                  {showExplanations && (
+                    <td className="col-explanation">
+                      {question.explanation ? (
+                        <div className="guide-explanation">
+                          <ExplanationBody text={question.explanation} />
+                        </div>
+                      ) : null}
+                    </td>
+                  )}
                 </tr>
               ))}
             </tbody>
@@ -300,8 +312,8 @@ function GuidePage({ onBack }) {
   return (
     <div className="guide-page">
       <SEOHead 
-        title="題庫導讀"
-        description="瀏覽計程車執業登記證完整題庫，包含法規與地理類別所有題目與正確答案。"
+        title="題庫完整導讀"
+        description="瀏覽計程車執業登記證完整題庫，包含法規與地理類別所有題目與正確答案。法規題若有解析，會列在正確答案後方。"
         path="/read"
         noIndex={true}
       />
@@ -309,7 +321,7 @@ function GuidePage({ onBack }) {
         <button className="back-button" onClick={onBack}>
           ← 返回首頁
         </button>
-        <h1>題庫導讀</h1>
+        <h1>題庫完整導讀</h1>
       </header>
 
       <div className="guide-content">

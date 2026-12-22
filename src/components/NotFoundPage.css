@@ -1,6 +1,6 @@
 .not-found-page {
   min-height: 100vh;
-  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  background: var(--color-bg);
   color: #e0e0e0;
   display: flex;
   align-items: center;
@@ -51,14 +51,14 @@
 }
 
 .home-button {
-  background: linear-gradient(135deg, #FFB800, #ff9500);
-  color: #1a1a2e;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 .guide-button {
-  background: rgba(0, 212, 255, 0.2);
-  color: #00D4FF;
-  border: 1px solid #00D4FF;
+  background: var(--color-surface);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
 }
 
 .home-button:hover,
@@ -76,7 +76,7 @@
 }
 
 .helpful-links h2 {
-  color: #00D4FF;
+  color: var(--color-primary);
   font-size: 1.1rem;
   margin-bottom: 1rem;
 }
@@ -102,7 +102,7 @@
 }
 
 .helpful-links a:hover {
-  color: #00D4FF;
+  color: var(--color-primary);
 }
 
 @media (max-width: 600px) {

@@ -1,6 +1,7 @@
 import { Link, useParams, useNavigate } from 'react-router-dom'
 import SEOHead from './SEOHead'
 import { getArticleBySlug, getArticleTitleBySlug } from '../data/guideArticles'
+import { splitSourceText } from '../utils/explanationFormat'
 import './ArticleContent.css'
 
 function ArticleContent() {
@@ -54,9 +55,15 @@ function ArticleContent() {
             {section.subsections.map((sub, subIdx) => (
               <div key={subIdx} className="subsection">
                 <h3>{sub.h3}</h3>
-                {sub.content.map((para, pIdx) => (
-                  <p key={pIdx}>{para}</p>
-                ))}
+                {sub.content.map((para, pIdx) => {
+                  const { body, source } = splitSourceText(para)
+                  return (
+                    <div key={pIdx} className="article-para">
+                      {body ? <p>{body}</p> : null}
+                      {source ? <p className="explanation-source">{source}</p> : null}
+                    </div>
+                  )
+                })}
               </div>
             ))}
           </section>

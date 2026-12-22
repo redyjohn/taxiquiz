@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import SEOHead from './SEOHead'
 import { getWrongNotebook, removeWrongQuestion, clearWrongNotebook } from '../utils/studyProgress'
+import ExplanationBody from './ExplanationBody'
 import './StudyPages.css'
 
 function WrongNotebookPage() {
@@ -64,7 +65,7 @@ function WrongNotebookPage() {
               {item.explanation && (
                 <div className="study-explanation">
                   <strong>解析：</strong>
-                  <p>{item.explanation}</p>
+                  <ExplanationBody text={item.explanation} />
                 </div>
               )}
               <button

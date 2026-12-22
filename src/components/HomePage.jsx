@@ -288,7 +288,7 @@ function HomePage({ onStartQuiz, onBack }) {
         <h1>計程車執業登記證 題庫練習系統</h1>
         <p>選擇您要練習的題目範圍。答題後可看正確答案；亦可使用計時模考、錯題本與進度統計。</p>
         <p className="practice-tools">
-          <Link to="/study">題庫導讀專區</Link>
+          <Link to="/study">題庫分段導讀</Link>
           {' · '}
           <Link to="/notebook">我的錯題本</Link>
           {' · '}
@@ -321,7 +321,7 @@ function HomePage({ onStartQuiz, onBack }) {
           <div className="start-section">
             {selectedRange.end === 0 ? (
               <div className="updating-notice">
-                <p>🚧 此題庫正在更新中，敬請期待！</p>
+                <p>此題庫正在更新中，敬請期待！</p>
               </div>
             ) : (
               <div className="start-buttons">

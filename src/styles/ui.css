@@ -1,0 +1,445 @@
+/* Shared page chrome, buttons, and links. Imported last so it wins over page CSS. */
+
+.welcome-page,
+.home-page,
+.guide-page,
+.quiz-page,
+.result-page,
+.study-page,
+.about-page,
+.privacy-page,
+.notice-page,
+.article-content-page,
+.contact-page,
+.terms-page,
+.not-found-page {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.site-header,
+.header-nav,
+.app-footer {
+  background: var(--color-surface);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: none;
+}
+
+.app-footer {
+  border-top: 1px solid var(--color-border);
+}
+
+.header-logo,
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-primary);
+}
+
+.nav-link {
+  color: var(--color-text-secondary);
+  min-height: var(--touch);
+  display: inline-flex;
+  align-items: center;
+}
+
+.menu-toggle {
+  width: var(--touch);
+  height: var(--touch);
+  padding: 12px 10px;
+}
+
+.footer-links a {
+  color: var(--color-primary);
+  min-height: var(--touch);
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-copyright,
+.footer-disclaimer {
+  color: var(--color-muted);
+}
+
+/* Back controls: same gold outline button on every page */
+.back-link,
+.back-button,
+.back-link-button,
+.article-header .back-button,
+.about-header .back-link,
+.privacy-header .back-link,
+.notice-header .back-link,
+.study-header .back-link,
+.contact-header .back-link,
+.terms-header .back-link,
+.guide-header .back-button,
+.quiz-header .back-button,
+.home-header .back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch);
+  padding: 0.5rem 1rem;
+  background: var(--color-surface);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--motion), color var(--motion), border-color var(--motion);
+}
+
+.back-link:hover,
+.back-button:hover,
+.back-link-button:hover,
+.article-header .back-button:hover,
+.about-header .back-link:hover,
+.privacy-header .back-link:hover,
+.notice-header .back-link:hover,
+.study-header .back-link:hover,
+.contact-header .back-link:hover,
+.terms-header .back-link:hover,
+.guide-header .back-button:hover,
+.quiz-header .back-button:hover,
+.home-header .back-button:hover {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+  text-decoration: none;
+}
+
+.back-link-button {
+  margin-bottom: 1.25rem;
+}
+
+/* Shared action buttons */
+.ui-btn,
+.start-button,
+.action-button,
+.nav-button,
+.submit-button,
+.contact-email,
+.study-clear-btn,
+.home-button,
+.not-found-page .guide-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch);
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--motion), color var(--motion), border-color var(--motion), box-shadow var(--motion);
+}
+
+.ui-btn-primary,
+.start-button,
+.action-button.primary,
+.nav-button.primary,
+.submit-button,
+.contact-email,
+.home-button {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border: 2px solid var(--color-primary);
+  box-shadow: none;
+}
+
+.ui-btn-primary:hover,
+.start-button:hover,
+.action-button.primary:hover,
+.nav-button.primary:hover:not(:disabled),
+.submit-button:hover:not(:disabled),
+.contact-email:hover,
+.home-button:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: var(--color-on-primary);
+  transform: none;
+  box-shadow: 0 4px 12px rgba(255, 184, 0, 0.28);
+}
+
+.ui-btn-secondary,
+.action-button.secondary,
+.action-button.retry-wrong,
+.start-button.timed-button,
+.nav-button,
+.study-clear-btn,
+.not-found-page .guide-button {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-primary);
+  box-shadow: none;
+}
+
+.ui-btn-secondary:hover,
+.action-button.secondary:hover,
+.action-button.retry-wrong:hover,
+.start-button.timed-button:hover,
+.nav-button:hover:not(:disabled),
+.study-clear-btn:hover,
+.not-found-page .guide-button:hover {
+  background: rgba(255, 184, 0, 0.14);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  transform: none;
+  box-shadow: none;
+}
+
+.start-button.timed-button {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.selection-button,
+.category-button,
+.type-button,
+.exam-district-button,
+.region-button,
+.option-button {
+  min-height: var(--touch);
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.selection-button:hover,
+.category-button:hover,
+.type-button:hover,
+.exam-district-button:hover,
+.region-button:hover,
+.option-button:hover:not(:disabled) {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+}
+
+.selection-button.active,
+.option-button.selected {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+}
+
+.welcome-button,
+.guide-card,
+.article-card,
+.study-bank-card,
+.study-question-card,
+.selection-step,
+.question-card,
+.result-container,
+.contact-card,
+.faq-item,
+.helpful-links {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.welcome-button:hover,
+.guide-card:hover,
+.article-card:hover {
+  border-color: var(--color-primary);
+  background: rgba(255, 184, 0, 0.08);
+}
+
+.study-chunk-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: var(--touch);
+  padding: 0.45rem 0.8rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.study-chunk-link:hover {
+  background: rgba(255, 184, 0, 0.12);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.site-branding,
+.welcome-page h1,
+.welcome-page h2,
+.welcome-page h3,
+.home-header h1,
+.quiz-header,
+.guide-header,
+.about-header,
+.privacy-header,
+.notice-header,
+.article-header {
+  position: static;
+  top: auto;
+}
+
+.guide-header h1,
+.about-header h1,
+.privacy-header h1,
+.notice-header h1,
+.article-header h1,
+.study-header h1,
+.contact-header h1,
+.terms-header h1,
+.about-content h2,
+.privacy-content h2,
+.contact-content h2,
+.terms-content h2,
+.study-bank-card h2,
+.study-group-title,
+.study-related h2,
+.helpful-links h2,
+.article-body h2,
+.guide-article h1,
+.guide-article h3 {
+  color: var(--color-primary);
+}
+
+.contact-content h2,
+.terms-content h2 {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-content a,
+.privacy-content a,
+.terms-content a,
+.study-related a,
+.study-pagination a,
+.practice-tools a,
+.related-reading a,
+.guide-read-more,
+.article-error a,
+.helpful-links a {
+  color: var(--color-primary);
+}
+
+.about-content a:hover,
+.privacy-content a:hover,
+.terms-content a:hover,
+.study-related a:hover,
+.study-pagination a:hover,
+.practice-tools a:hover,
+.related-reading a:hover,
+.helpful-links a:hover {
+  color: var(--color-primary-hover);
+}
+
+.study-lead,
+.study-bank-card p,
+.contact-intro p,
+.faq-item p,
+.terms-content p,
+.terms-content li,
+.not-found-content > p {
+  color: var(--color-text-secondary);
+}
+
+.study-page,
+.quiz-page,
+.result-page,
+.study-questions,
+.study-question-card,
+.study-bank-card,
+.question-card,
+.explanation-box,
+.study-explanation,
+.review-explanation {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.study-q-text,
+.study-options li,
+.study-answer,
+.question-text,
+.option-text,
+.explanation-box,
+.study-explanation,
+.review-explanation,
+.explanation-source {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.study-disclaimer,
+.response-time p,
+.explanation-box,
+.study-explanation,
+.review-explanation {
+  background: rgba(255, 184, 0, 0.08);
+  border-left: 3px solid var(--color-primary);
+  color: var(--color-text-secondary);
+}
+
+.response-time p {
+  border-radius: var(--radius-sm);
+}
+
+.ad-label,
+.ad-placeholder .ad-size {
+  background: rgba(255, 184, 0, 0.16);
+  color: var(--color-primary);
+}
+
+.button-icon,
+.logo-icon,
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.button-icon svg,
+.logo-icon svg,
+.contact-icon svg {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.logo-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .header-nav .nav-link {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .study-chunk-link {
+    font-size: 0.75rem;
+    padding: 0.45rem 0.3rem;
+  }
+}
+
+.ui-icon {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import SEOHead from './SEOHead'
+import UiIcon from './UiIcon'
 import './ContactPage.css'
 
 function ContactPage() {
@@ -25,7 +26,7 @@ function ContactPage() {
 
         <section className="contact-methods">
           <div className="contact-card">
-            <div className="contact-icon">📧</div>
+            <div className="contact-icon"><UiIcon name="mail" /></div>
             <h3>電子郵件</h3>
             <p>如有題庫錯誤回報、功能建議或任何問題，歡迎來信：</p>
             <a href="mailto:redyjohn1008@gmail.com" className="contact-email">
@@ -38,19 +39,19 @@ function ContactPage() {
           <h2>常見聯繫事項</h2>
           <div className="faq-list">
             <div className="faq-item">
-              <h3>🔧 題庫錯誤回報</h3>
+              <h3>題庫錯誤回報</h3>
               <p>
                 發現題目內容、答案或選項有誤？請來信告知題號、題目內容及正確資訊，我們會盡速修正。
               </p>
             </div>
             <div className="faq-item">
-              <h3>💡 功能建議</h3>
+              <h3>功能建議</h3>
               <p>
                 對網站有任何改善建議或新功能需求？歡迎提供您的寶貴意見，協助我們持續優化使用體驗。
               </p>
             </div>
             <div className="faq-item">
-              <h3>📋 合作洽談</h3>
+              <h3>合作洽談</h3>
               <p>
                 如有商業合作或內容授權相關事宜，請透過電子郵件聯繫，我們會盡快回覆。
               </p>

@@ -6,7 +6,7 @@ function Footer() {
     <footer className="app-footer">
       <div className="footer-content">
         <div className="footer-links">
-          <Link to="/study">題庫導讀</Link>
+          <Link to="/study">題庫分段導讀</Link>
           <span className="separator">|</span>
           <Link to="/guide">考照百科</Link>
           <span className="separator">|</span>

@@ -182,10 +182,18 @@
   min-width: 800px;
 }
 
+.questions-table.has-explanations {
+  min-width: 1100px;
+}
+
 /* 桌面版保持表格布局 */
 @media (min-width: 769px) {
   .questions-table {
     min-width: 800px;
+  }
+
+  .questions-table.has-explanations {
+    min-width: 1100px;
   }
 }
 
@@ -240,6 +248,31 @@
 .col-answer {
   width: 120px;
   text-align: center;
+}
+
+.col-explanation {
+  min-width: 280px;
+  line-height: 1.6;
+}
+
+.guide-explanation {
+  color: #d0d0d0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.guide-explanation p {
+  margin: 0;
+}
+
+.guide-explanation .explanation-source {
+  display: block;
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #9aa8b5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .correct-answer-badge {
@@ -464,6 +497,25 @@
     font-weight: 600;
     color: #FFB800;
     margin-right: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .questions-table td.col-explanation {
+    margin-top: 0.5rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .questions-table td.col-explanation:empty {
+    display: none;
+  }
+
+  .questions-table td.col-explanation::before {
+    content: "解析：";
+    display: block;
+    font-weight: 600;
+    color: #FFB800;
+    margin-bottom: 0.5rem;
     font-size: 0.9rem;
   }
 

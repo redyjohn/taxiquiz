@@ -79,7 +79,8 @@ function AboutPage() {
             <li><strong>完整題庫涵蓋：</strong>法規與地理兩大類別，並持續補齊縣市題庫</li>
             <li><strong>多元練習模式：</strong>選擇題、是非題、模擬測驗、計時模考</li>
             <li><strong>即時反饋：</strong>答題後立即顯示正確答案</li>
-            <li><strong>題庫導讀專區：</strong>導讀頁列出題目與正確答案；已核對頁面另附解析，方便複習</li>
+            <li><strong>題庫完整導讀：</strong>一次列出完整題庫；法規題若有解析，會列在正確答案後方</li>
+            <li><strong>題庫分段導讀：</strong>導讀頁列出題目與正確答案；已核對頁面另附解析，方便複習</li>
             <li><strong>錯題本與進度：</strong>本機儲存錯題與正確率統計</li>
           </ul>
         </section>

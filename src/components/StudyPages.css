@@ -1,8 +1,12 @@
 .study-page {
   min-height: 100vh;
-  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  width: 100%;
+  max-width: 100%;
+  background: var(--color-bg);
   color: #e0e0e0;
   padding: 2rem 1.25rem 3rem;
+  text-align: left;
+  overflow-x: hidden;
 }
 
 .study-header {
@@ -11,7 +15,7 @@
 }
 
 .study-header .back-link {
-  color: #00D4FF;
+  color: var(--color-primary);
   text-decoration: none;
   display: inline-block;
   margin-bottom: 0.75rem;
@@ -38,11 +42,26 @@
   margin: 0;
 }
 
+.study-bank-group {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
+
+.study-group-title {
+  color: var(--color-primary);
+  font-size: 1.35rem;
+  margin: 0 0 1rem;
+}
+
 .study-bank-list {
   max-width: 900px;
   margin: 0 auto 2rem;
   display: grid;
   gap: 1.25rem;
+}
+
+.study-bank-group .study-bank-list {
+  margin: 0;
 }
 
 .study-bank-card {
@@ -53,7 +72,7 @@
 }
 
 .study-bank-card h2 {
-  color: #00D4FF;
+  color: var(--color-primary);
   font-size: 1.2rem;
   margin: 0 0 0.5rem;
 }
@@ -65,18 +84,22 @@
 }
 
 .study-chunk-links {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0.5rem;
 }
 
 .study-chunk-link {
-  background: rgba(0, 212, 255, 0.12);
-  color: #00D4FF;
+  background: var(--color-surface);
+  color: var(--color-primary);
   text-decoration: none;
   padding: 0.4rem 0.7rem;
   border-radius: 6px;
   font-size: 0.85rem;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .study-chunk-link:hover {
@@ -95,14 +118,16 @@
 }
 
 .study-related a {
-  color: #00D4FF;
+  color: var(--color-primary);
 }
 
 .study-questions {
   max-width: 900px;
+  width: 100%;
   margin: 0 auto 2rem;
   display: grid;
   gap: 1.25rem;
+  min-width: 0;
 }
 
 .study-question-card {
@@ -110,6 +135,9 @@
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   padding: 1.25rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .study-question-card h2 {
@@ -121,6 +149,8 @@
 .study-q-text {
   line-height: 1.7;
   margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .study-options {
@@ -132,6 +162,8 @@
 .study-options li {
   padding: 0.35rem 0;
   color: #c0c0c0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .study-options li.correct {
@@ -142,18 +174,34 @@
 .study-answer {
   margin: 0 0 0.75rem;
   color: #7CFC9A;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .study-explanation {
-  background: rgba(0, 212, 255, 0.08);
+  background: rgba(255, 184, 0, 0.08);
   border-radius: 8px;
   padding: 0.85rem 1rem;
   line-height: 1.7;
   color: #d0d0d0;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .study-explanation p {
   margin: 0.35rem 0 0;
+}
+
+.explanation-source {
+  display: block;
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #9aa8b5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .study-pagination {
@@ -165,7 +213,7 @@
 }
 
 .study-pagination a {
-  color: #00D4FF;
+  color: var(--color-primary);
   text-decoration: none;
 }
 
@@ -194,7 +242,7 @@
 
 .review-explanation {
   margin-top: 0.75rem;
-  background: rgba(0, 212, 255, 0.08);
+  background: rgba(255, 184, 0, 0.08);
   border-radius: 8px;
   padding: 0.75rem 1rem;
   line-height: 1.6;
@@ -205,6 +253,22 @@
   margin: 0.35rem 0 0;
 }
 
+.review-explanation .explanation-source {
+  display: block;
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #9aa8b5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .study-chunk-links {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 600px) {
   .study-page {
     padding: 1rem;
@@ -212,5 +276,18 @@
 
   .study-header h1 {
     font-size: 1.4rem;
+  }
+
+  .study-chunk-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .study-chunk-link {
+    font-size: 0.75rem;
+    padding: 0.45rem 0.35rem;
+  }
+
+  .study-question-card {
+    padding: 1rem 0.85rem;
   }
 }

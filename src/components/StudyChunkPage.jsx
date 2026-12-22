@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import SEOHead from './SEOHead'
-import { getStudyBank, STUDY_CHUNK_SIZE, getChunkRange } from '../data/studyBanks'
+import { getStudyBank, STUDY_CHUNK_SIZE, getChunkRange, getChunkSlice } from '../data/studyBanks'
 import { REVIEWED_STUDY_PAGES } from '../data/reviewedStudyPages'
 import { loadQuestionBank } from '../utils/questionLoader'
+import ExplanationBody from './ExplanationBody'
 import './StudyPages.css'
 
 function formatAnswer(q) {
@@ -35,8 +36,7 @@ function StudyChunkPage() {
         if (cancelled) return
         const all = data.questions || []
         setTotal(all.length)
-        const { start, end } = getChunkRange(pageNum, all.length)
-        setQuestions(all.filter((q) => q.id >= start && q.id <= end))
+        setQuestions(getChunkSlice(all, pageNum))
         setError(null)
       } catch (err) {
         if (!cancelled) setError(err.message)
@@ -52,13 +52,15 @@ function StudyChunkPage() {
     return (
       <div className="study-page">
         <SEOHead title="找不到題庫" noIndex />
-        <p>找不到此題庫。<Link to="/study">返回導讀專區</Link></p>
+        <p>找不到此題庫。<Link to="/study">返回題庫分段導讀</Link></p>
       </div>
     )
   }
 
   const totalPages = Math.max(1, Math.ceil(total / STUDY_CHUNK_SIZE))
   const { start, end } = getChunkRange(pageNum, total || 1)
+  const firstId = questions[0]?.id
+  const lastId = questions[questions.length - 1]?.id
   const title = `${bank.title}（第 ${pageNum} 頁）`
   const description = `${bank.description} 第 ${start}-${end} 題，含題目與正確答案。`
   const noIndex = !REVIEWED_STUDY_PAGES.includes(`${bank.id}/${pageNum}`)
@@ -72,10 +74,11 @@ function StudyChunkPage() {
         noIndex={noIndex}
       />
       <header className="study-header">
-        <Link to="/study" className="back-link">← 返回導讀專區</Link>
+        <Link to="/study" className="back-link">← 返回題庫分段導讀</Link>
         <h1>{bank.title}</h1>
         <p className="study-lead">
-          第 {pageNum} / {totalPages || '…'} 頁（題號 {start}-{end || '…'}）
+          第 {pageNum} / {totalPages || '…'} 頁
+          {firstId != null && lastId != null ? `（題號 ${firstId}-${lastId}）` : ''}
         </p>
         <p className="study-disclaimer">
           本頁列出題目與正確答案；已核對的題目另附解析。正式以官方題庫與警察／監理機關公告為準。
@@ -107,7 +110,7 @@ function StudyChunkPage() {
               {q.explanation && (
                 <div className="study-explanation">
                   <strong>解析：</strong>
-                  <p>{q.explanation}</p>
+                  <ExplanationBody text={q.explanation} />
                 </div>
               )}
             </article>

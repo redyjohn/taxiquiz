@@ -67,7 +67,7 @@ function ProgressPage() {
         <ul>
           <li><Link to="/practice">題庫練習</Link></li>
           <li><Link to="/notebook">我的錯題本</Link></li>
-          <li><Link to="/study">題庫導讀專區</Link></li>
+          <li><Link to="/study">題庫分段導讀</Link></li>
         </ul>
       </section>
     </div>

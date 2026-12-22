@@ -1,7 +1,11 @@
 .quiz-page {
   min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
   background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
   color: #F8FAFC;
+  text-align: left;
+  overflow-x: hidden;
 }
 
 .quiz-content {
@@ -166,6 +170,8 @@
   margin-bottom: 2rem;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
   border: 1px solid rgba(255, 184, 0, 0.2);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .question-number {
@@ -185,6 +191,8 @@
   line-height: 1.6;
   color: #F8FAFC;
   font-weight: 600;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .options-container {
@@ -244,6 +252,9 @@
 
 .option-text {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .checkmark {
@@ -449,15 +460,29 @@
 
 .explanation-box {
   margin-top: 0.75rem;
-  background: rgba(0, 212, 255, 0.1);
+  background: rgba(255, 184, 0, 0.08);
   border-radius: 8px;
   padding: 0.85rem 1rem;
   line-height: 1.7;
   color: #e0e0e0;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .explanation-box p {
   margin: 0.4rem 0 0;
+}
+
+.explanation-box .explanation-source {
+  display: block;
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #9aa8b5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .explanation-note {

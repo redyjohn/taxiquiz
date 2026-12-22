@@ -23,10 +23,10 @@ const staticRoutes = [
     content: `
       <h1>計程車執業登記證題庫練習</h1>
       <p>2026 最新全台地理與法規模擬測驗</p>
-      <p>本站提供法規／地理題庫練習、計時模考、錯題本，以及可索引的題庫導讀專區與考照百科文章。</p>
+      <p>本站提供法規／地理題庫練習、計時模考、錯題本，以及可索引的題庫分段導讀與考照百科文章。</p>
       <nav>
         <a href="/practice">題庫練習</a>
-        <a href="/study">題庫導讀專區</a>
+        <a href="/study">題庫分段導讀</a>
         <a href="/guide">考照百科中心</a>
         <a href="/about">關於我們</a>
       </nav>
@@ -109,17 +109,17 @@ const staticRoutes = [
         <li>計時模考：依正式測驗節奏抽題，方便檢查答題速度與正確率。</li>
       </ul>
       <h2>建議練習方式</h2>
-      <p>第一次使用可先從法規題開始，熟悉題型後再練報考縣市的地理題。若想先閱讀題目與正確答案，可前往 <a href="/study">題庫導讀專區</a>；考照流程與資格說明請見 <a href="/guide">考照百科中心</a>。</p>
-      <p><a href="/study">前往題庫導讀專區</a> · <a href="/guide">前往考照百科中心</a></p>
+      <p>第一次使用可先從法規題開始，熟悉題型後再練報考縣市的地理題。若想先閱讀題目與正確答案，可前往 <a href="/study">題庫分段導讀</a>；考照流程與資格說明請見 <a href="/guide">考照百科中心</a>。</p>
+      <p><a href="/study">前往題庫分段導讀</a> · <a href="/guide">前往考照百科中心</a></p>
     `,
   },
   {
     path: '/read',
     outputPath: 'read/index.html',
-    title: '題庫導讀 - 計程車執業登記證題庫練習',
-    description: '瀏覽題庫題目與答案。',
+    title: '題庫完整導讀 - 計程車執業登記證題庫練習',
+    description: '瀏覽完整題庫題目與答案。法規題若有解析，會列在正確答案後方。',
     noIndex: true,
-    content: `<h1>題庫導讀</h1><p>建議改用<a href="/study">題庫導讀專區</a>閱讀題目與正確答案。</p>`,
+    content: `<h1>題庫完整導讀</h1><p>可一次瀏覽完整題庫。若想分頁閱讀，請改用<a href="/study">題庫分段導讀</a>。</p>`,
   },
   {
     path: '/notebook',
@@ -148,7 +148,7 @@ const staticRoutes = [
       <p>抱歉，您要找的頁面不存在或已被移除。</p>
       <nav>
         <a href="/">首頁</a>
-        <a href="/study">題庫導讀</a>
+        <a href="/study">題庫分段導讀</a>
         <a href="/guide">考照百科</a>
         <a href="/contact">聯絡我們</a>
       </nav>

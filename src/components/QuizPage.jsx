@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { loadQuestionBank, filterQuestionsByRange, shuffleQuestions } from '../utils/questionLoader'
 import { getQuestionBankPath } from '../data/questionStructure'
 import QuizResult from './QuizResult'
+import ExplanationBody from './ExplanationBody'
 import './QuizPage.css'
 
 function QuizPage({ quizConfig, onBack }) {
@@ -360,7 +361,7 @@ function QuizPage({ quizConfig, onBack }) {
               {currentQuestion.explanation && (
                 <div className="explanation-box">
                   <strong>解析：</strong>
-                  <p>{currentQuestion.explanation}</p>
+                  <ExplanationBody text={currentQuestion.explanation} />
                 </div>
               )}
             </div>

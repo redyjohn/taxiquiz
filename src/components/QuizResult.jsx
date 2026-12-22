@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { saveWrongQuestions, recordQuizSession } from '../utils/studyProgress'
+import ExplanationBody from './ExplanationBody'
 import './QuizResult.css'
 
 function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWrongQuestions }) {
@@ -26,7 +27,7 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
 
   const getScoreColor = () => {
     if (score >= 80) return '#FFB800'
-    if (score >= 60) return '#00D4FF'
+    if (score >= 60) return '#FFB800'
     return '#f44336'
   }
 
@@ -112,7 +113,7 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
                     {question.explanation && (
                       <div className="review-explanation">
                         <strong>解析：</strong>
-                        <p>{question.explanation}</p>
+                        <ExplanationBody text={question.explanation} />
                       </div>
                     )}
                   </div>

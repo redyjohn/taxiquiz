@@ -168,7 +168,7 @@
 }
 
 .practice-tools a {
-  color: #00D4FF;
+  color: var(--color-primary);
 }
 
 .start-button {
@@ -185,12 +185,15 @@
 }
 
 .start-button.timed-button {
-  background: #00D4FF;
-  box-shadow: 0 4px 16px rgba(0, 212, 255, 0.4);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-primary);
+  box-shadow: none;
 }
 
 .start-button.timed-button:hover {
-  background: #33ddff;
+  background: rgba(255, 184, 0, 0.14);
+  color: var(--color-primary);
 }
 
 .start-button:hover {

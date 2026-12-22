@@ -237,7 +237,7 @@
 
 .guide-read-more {
   font-size: 0.9rem;
-  color: #60A5FA;
+  color: var(--color-primary);
   font-weight: 500;
 }
 

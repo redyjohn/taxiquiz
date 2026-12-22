@@ -2,6 +2,7 @@
   min-height: 100vh;
   background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
   padding: 0;
+  text-align: left;
 }
 
 .result-native-ad {
@@ -233,6 +234,33 @@
   margin-bottom: 0.3rem;
 }
 
+.review-explanation {
+  margin-top: 0.75rem;
+  background: rgba(255, 184, 0, 0.08);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  line-height: 1.6;
+  color: #d0d0d0;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.review-explanation p {
+  margin: 0.35rem 0 0;
+}
+
+.review-explanation .explanation-source {
+  display: block;
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #9aa8b5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 .result-actions {
   display: flex;
   gap: 1rem;
@@ -300,15 +328,15 @@
 }
 
 .action-button.retry-wrong {
-  background: #00D4FF;
-  color: #0F172A;
-  border: 2px solid #00D4FF;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-primary);
 }
 
 .action-button.retry-wrong:hover {
-  background: #00B8E6;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.4);
+  background: rgba(255, 184, 0, 0.14);
+  color: var(--color-primary);
+  transform: none;
 }
 
 @media (max-width: 768px) {
