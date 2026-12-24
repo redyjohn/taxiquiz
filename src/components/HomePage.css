@@ -63,6 +63,12 @@
   opacity: 0.95;
 }
 
+.home-header .bank-updated-note {
+  font-size: 1rem;
+  color: #FFB800;
+  margin: 0.75rem 0 0;
+}
+
 .selection-container {
   max-width: 1200px;
   margin: 0 auto;

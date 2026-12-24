@@ -1,132 +1,652 @@
 [
-  { "id": 1, "question": "出礦坑位於苗栗縣公館鄉開礦村?", "correct_answer": true },
-  { "id": 2, "question": "苗栗市貓貍山公園,因山上立有羅福星銅像,故又名福星山。", "correct_answer": true },
-  { "id": 3, "question": "「龍騰斷橋」因位於苗栗縣三義鄉魚藤坪段所以又名魚藤坪斷橋?", "correct_answer": true },
-  { "id": 4, "question": "向天湖位於苗栗縣南庄鄉?", "correct_answer": true },
-  { "id": 5, "question": "苗栗縣後龍鎮十班坑位於台1線與119縣道交接處?", "correct_answer": false },
-  { "id": 6, "question": "苗栗縣龍昇湖位於造橋鄉西側,又名「大潭埤」,毗鄰頭屋鄉?", "correct_answer": false },
-  { "id": 7, "question": "苗栗縣象山孔廟位於頭屋鄉明德村,屬於頭屋鄉的四大風景區之一?", "correct_answer": false },
-  { "id": 8, "question": "台灣油礦陳列館位於苗栗縣公館鄉開礦村?", "correct_answer": true },
-  { "id": 9, "question": "位於苗栗縣造橋鄉的香格里拉樂園內,設有「張北和」藝術紀念館?", "correct_answer": false },
-  { "id": 10, "question": "通霄鎮中正路與中山路口(通霄火車站前方道路)有一座大型通霄鎮平面地圖?", "correct_answer": true },
-  { "id": 11, "question": "苗栗縣後龍鎮的龍港,早期稱為「公司寮」?", "correct_answer": true },
-  { "id": 12, "question": "通霄鎮市區前往秋茂園,是往南的方向走?", "correct_answer": false },
-  { "id": 13, "question": "苗栗縣後龍鎮外埔漁港位於台61線西濱公路旁?", "correct_answer": true },
-  { "id": 14, "question": "通霄鎮往大湖鄉可經由縣道128線、台6線、台72線及台3線省道接通?", "correct_answer": true },
-  { "id": 15, "question": "苗栗縣南庄鄉有一條全台最迷你的老街,即所謂的「桂花巷」?", "correct_answer": true },
-  { "id": 16, "question": "苗栗縣目前只有苗栗市及頭份市二個市?", "correct_answer": true },
-  { "id": 17, "question": "國道一號(中山高速公路)及國道三號(福爾摩沙高速公路)皆有經過苗栗縣?", "correct_answer": true },
-  { "id": 18, "question": "由苗栗市走台13甲線北上可到達造橋鄉、竹南鎮及頭份市?", "correct_answer": true },
-  { "id": 19, "question": "苗栗市走經國路經頭屋大橋可到頭屋鄉、獅潭鄉?", "correct_answer": true },
-  { "id": 20, "question": "三義鄉的水美街,是以木雕聞名之街道?", "correct_answer": true },
-  { "id": 21, "question": "卓蘭鎮是苗栗縣最南端的行政區域?", "correct_answer": true },
-  { "id": 22, "question": "苗栗縣西濱快速公路編號為台61線?", "correct_answer": true },
-  { "id": 23, "question": "台72線東西向快速道路起、終點分別為後龍鎮及獅潭鄉?", "correct_answer": true },
-  { "id": 24, "question": "由後龍鎮走台6線可到達苗栗市、公館鄉及獅潭鄉?", "correct_answer": true },
-  { "id": 25, "question": "泰安溫泉位於苗栗縣泰安鄉清安村與錦水村?", "correct_answer": true },
-  { "id": 26, "question": "苗栗市玉清宮位於苗栗市玉清里玉清路旁?", "correct_answer": true },
-  { "id": 27, "question": "苗栗縣政府位於苗栗市中正路上?", "correct_answer": false },
-  { "id": 28, "question": "台鐵西部縱貫線鐵路在竹南站分為山、海兩線?", "correct_answer": true },
-  { "id": 29, "question": "竹南火車站分為東站(博愛街)及西站(中山路)?", "correct_answer": false },
-  { "id": 30, "question": "苗栗縣警察局位於苗栗市府前路與縣府路口?", "correct_answer": true },
-  { "id": 31, "question": "頭份警察分局位於頭份市信東路旁?", "correct_answer": false },
-  { "id": 32, "question": "苗栗縣消防局位於苗栗市經國路旁?", "correct_answer": false },
-  { "id": 33, "question": "苗栗市火車站位於苗栗市為公路與中山路口?", "correct_answer": true },
-  { "id": 34, "question": "苗栗縣警察局交通警察隊、苗栗監理站及苗栗縣政府消防局皆位於苗栗市福麗里?", "correct_answer": true },
-  { "id": 35, "question": "由苗栗市走台13線南下可到達銅鑼鄉及三義鄉?", "correct_answer": true },
-  { "id": 36, "question": "由苗栗市走台6線可到達公館鄉、獅潭鄉?", "correct_answer": true },
-  { "id": 37, "question": "台3線省道經過苗栗縣頭份市、三灣鄉、獅潭鄉、大湖鄉及卓蘭鎮?", "correct_answer": true },
-  { "id": 38, "question": "由三義鄉走縣道130線西行可到達苑裡鎮?", "correct_answer": true },
-  { "id": 39, "question": "苗栗縣警察局竹南分局位於竹南鎮中正路上?", "correct_answer": false },
-  { "id": 40, "question": "苗栗縣共有十八個鄉鎮市?", "correct_answer": true },
-  { "id": 41, "question": "通霄鎮鹽來館(通霄精鹽場)位於台1線與台61線旁?", "correct_answer": true },
-  { "id": 42, "question": "苗栗縣立游泳池位於苗栗市中正路旁?", "correct_answer": false },
-  { "id": 43, "question": "苗栗縣立巨蛋體育館及苗栗縣立圖書館皆位於苗栗市國華路旁?", "correct_answer": false },
-  { "id": 44, "question": "苗栗地方法院位於苗栗市中正路、苗栗縣民生習慣稱為二坪山?", "correct_answer": true },
-  { "id": 45, "question": "國立聯合大學(二坪山校區)位於苗栗市恭敬里?", "correct_answer": true },
-  { "id": 46, "question": "苗栗地方法院檢察署位於苗栗市中正路旁?", "correct_answer": true },
-  { "id": 47, "question": "苗栗縣議會位於苗栗市玉華里?", "correct_answer": true },
-  { "id": 48, "question": "竹南警察分局及竹南鎮公所皆位於竹南鎮中正路上?", "correct_answer": false },
-  { "id": 49, "question": "苗栗縣政府衛生局位於後龍鎮中山路上(後龍火車站旁)?", "correct_answer": false },
-  { "id": 50, "question": "苗栗縣內目前有苗栗市、頭份市及竹南鎮三個市?", "correct_answer": false },
-  { "id": 51, "question": "苗栗縣竹南鎮龍鳳漁港位於台61線西濱公路旁?", "correct_answer": true },
-  { "id": 52, "question": "苗栗縣通霄鎮白沙屯拱天宮(媽祖廟)位於台1線省道旁?", "correct_answer": true },
-  { "id": 53, "question": "竹南運動公園及頭份運動公園皆位於竹南鎮及頭份市交接處?", "correct_answer": true },
-  { "id": 54, "question": "雪霸國家公園管理處位於大湖鄉與卓蘭鎮交接處?", "correct_answer": false },
-  { "id": 55, "question": "泰安火車站是屬於苗栗縣行政區域?", "correct_answer": false },
-  { "id": 56, "question": "苗栗縣草莓的主要產地是在大湖鄉?", "correct_answer": true },
-  { "id": 57, "question": "苗栗縣葡萄的主要產地是在卓蘭鎮?", "correct_answer": true },
-  { "id": 58, "question": "苗栗縣紅棗的主要產地是在公館鄉?", "correct_answer": true },
-  { "id": 59, "question": "苗栗縣木雕的主要產地是在三義鄉?", "correct_answer": true },
-  { "id": 60, "question": "苗栗縣油礦的主要產地是在公館鄉(出礦坑)?", "correct_answer": true },
-  { "id": 61, "question": "由苗栗市走台13線省道南下跨越龜山大橋,分左右兩線,左線為台6線(至公館),右線為台13線(至銅鑼)?", "correct_answer": true },
-  { "id": 62, "question": "苗栗縣政府位於苗栗市縣府路與府前路口?", "correct_answer": true },
-  { "id": 63, "question": "國道一號(中山高速公路)苗栗交流道是位於苗栗市行政區域內?", "correct_answer": false },
-  { "id": 64, "question": "國道一號(中山高速公路)頭份交流道是位於頭份市行政區域內?", "correct_answer": true },
-  { "id": 65, "question": "國道一號(中山高速公路)公館交流道是位於公館鄉行政區域內?", "correct_answer": true },
-  { "id": 66, "question": "國道一號(中山高速公路)三義交流道是位於三義鄉行政區域內?", "correct_answer": true },
-  { "id": 67, "question": "苗栗縣警察局位於苗栗市府前路與縣府路口?", "correct_answer": true },
-  { "id": 68, "question": "苗栗縣立文化中心(圖書館及演藝廳)位於苗栗市自治路旁?", "correct_answer": true },
-  { "id": 69, "question": "台72線(東西向快速公路後龍汶水段)有經過苗栗市、頭屋鄉、公館鄉及獅潭鄉?", "correct_answer": true },
-  { "id": 70, "question": "明德水庫位於苗栗縣頭屋鄉境內?", "correct_answer": true },
-  { "id": 71, "question": "永和山水庫位於苗栗縣頭份市境內?", "correct_answer": true },
-  { "id": 72, "question": "鯉魚潭水庫位於苗栗縣三義鄉境內?", "correct_answer": true },
-  { "id": 73, "question": "明德水庫及永和山水庫皆有跨越苗栗縣二個行政區域?", "correct_answer": true },
-  { "id": 74, "question": "鯉魚潭水庫有跨越苗栗縣及台中市二個行政區域?", "correct_answer": true },
-  { "id": 75, "question": "雪霸國家公園管理處位於大湖鄉台3線省道旁?", "correct_answer": true },
-  { "id": 76, "question": "台1線、台3線及台13線省道皆有經過苗栗縣行政區域?", "correct_answer": true },
-  { "id": 77, "question": "台6線及台13甲線省道皆有經過苗栗市行政區域?", "correct_answer": true },
-  { "id": 78, "question": "縣道119線、縣道121線及縣道124線皆有經過苗栗縣行政區域?", "correct_answer": true },
-  { "id": 79, "question": "苗栗警察分局位於苗栗市中山路旁?", "correct_answer": true },
-  { "id": 80, "question": "大湖警察分局位於大湖鄉中正路旁?", "correct_answer": true },
-  { "id": 81, "question": "竹南警察分局位於竹南鎮警察路旁?", "correct_answer": false },
-  { "id": 82, "question": "通霄警察分局位於通霄鎮信義路旁?", "correct_answer": true },
-  { "id": 83, "question": "頭份警察分局位於頭份市正門路旁?", "correct_answer": false },
-  { "id": 84, "question": "苗栗市公所位於苗栗市府前路與縣府路口?", "correct_answer": true },
-  { "id": 85, "question": "苗栗縣政府位於苗栗市府前路與縣府路口?", "correct_answer": true },
-  { "id": 86, "question": "苗栗縣稅務局位於苗栗市府前路與縣府路口?", "correct_answer": true },
-  { "id": 87, "question": "頭份市公所位於頭份市中山路與中正路口?", "correct_answer": true },
-  { "id": 88, "question": "苗栗市玉清宮(恩主公)位於苗栗市玉清路與為公路口?", "correct_answer": true },
-  { "id": 89, "question": "國道三號(福爾摩沙高速公路)通霄交流道位於通霄鎮內?", "correct_answer": true },
-  { "id": 90, "question": "國道三號(福爾摩沙高速公路)苑裡交流道位於苑裡鎮內?", "correct_answer": true },
-  { "id": 91, "question": "國道三號(福爾摩沙高速公路)後龍交流道位於後龍鎮內?", "correct_answer": true },
-  { "id": 92, "question": "國道三號(福爾摩沙高速公路)竹南交流道位於竹南鎮內?", "correct_answer": true },
-  { "id": 93, "question": "三義鄉勝興火車站是台灣西部縱貫鐵路最高的火車站?", "correct_answer": true },
-  { "id": 94, "question": "三義鄉龍騰斷橋(魚藤坪斷橋)是位於舊山線鐵路?", "correct_answer": true },
-  { "id": 95, "question": "苗栗市經國路北端連接台13甲線及台13線省道?", "correct_answer": true },
-  { "id": 96, "question": "苗栗市經國路南端連接台6線及台13線省道?", "correct_answer": true },
-  { "id": 97, "question": "苗栗監理站位於苗栗市福麗里中正路1102號?", "correct_answer": true },
-  { "id": 98, "question": "高鐵苗栗站位於苗栗縣後龍鎮校椅里?", "correct_answer": true },
-  { "id": 99, "question": "苗栗市為公路與英才路口及國華路口皆有地下道?", "correct_answer": true },
-  { "id": 100, "question": "苗栗縣政府第二辦公大樓位於苗栗市府前路旁?", "correct_answer": true },
-  { "id": 101, "question": "由苗栗火車站前(東站)前往苗栗縣政府最近的道路是為公路、英才路及縣府路?", "correct_answer": true },
-  { "id": 102, "question": "苗栗市戶政事務所位於至公路旁?", "correct_answer": true },
-  { "id": 103, "question": "苗栗縣泰安鄉清安舊名「洗水坑」,今泰安鄉行政中心所在地?", "correct_answer": true },
-  { "id": 104, "question": "苗栗縣頭份市地政事務所位於該鎮忠孝二路旁?", "correct_answer": false },
-  { "id": 105, "question": "苗栗縣竹南鎮戶政事務所位於該鎮中正路旁?", "correct_answer": true },
-  { "id": 106, "question": "有乘客老人要前往苗栗泰安鄉「長橋」您應開往該鄉的士林村?", "correct_answer": false },
-  { "id": 107, "question": "苗栗縣政府縣定歷史建築「重光診所」座落於銅鑼鄉銅鑼村內?", "correct_answer": true },
-  { "id": 108, "question": "苗栗縣泰安鄉梅園村因梅樹甚多盛產梅子得名?", "correct_answer": true },
-  { "id": 109, "question": "苗栗縣竹南河濱自然公園位於後龍溪出海口北岸?", "correct_answer": false },
-  { "id": 110, "question": "苗栗縣大湖草莓季:從每年12月至翌年4月,吸引大批人潮?", "correct_answer": true },
-  { "id": 111, "question": "後龍火車站位於後龍鎮北龍里中龍街?", "correct_answer": true },
-  { "id": 112, "question": "苗栗縣後龍鎮龍港漁港位於台61線西濱公路旁?", "correct_answer": true },
-  { "id": 113, "question": "造橋火車站位於造橋鄉平興路?", "correct_answer": false },
-  { "id": 114, "question": "三義火車站位於三義鄉苗13線道路旁?", "correct_answer": false },
-  { "id": 115, "question": "銅鑼火車站位於銅鑼鄉銅鑼街?", "correct_answer": true },
-  { "id": 116, "question": "通霄火車站位於通霄鎮中山路?", "correct_answer": true },
-  { "id": 117, "question": "苑裡火車站位於苑裡鎮中山路?", "correct_answer": false },
-  { "id": 118, "question": "苗栗縣政府位於苗栗市縣府路與府前路口?", "correct_answer": true },
-  { "id": 119, "question": "苗栗縣政府衛生局位於苗栗市大連街?", "correct_answer": false },
-  { "id": 120, "question": "苗栗縣政府環境保護局位於後龍鎮中山路上?", "correct_answer": false },
-  { "id": 121, "question": "苗栗縣警察局位於苗栗市府前路與縣府路口?", "correct_answer": true },
-  { "id": 122, "question": "苗栗縣警察局交通警察隊位於苗栗市福麗里?", "correct_answer": true },
-  { "id": 123, "question": "苗栗縣警察局苗栗分局位於苗栗市中山路?", "correct_answer": true },
-  { "id": 124, "question": "苗栗縣警察局頭份分局位於頭份市信東路?", "correct_answer": false },
-  { "id": 125, "question": "苗栗縣警察局竹南分局位於竹南鎮中正路?", "correct_answer": false },
-  { "id": 126, "question": "苗栗縣警察局大湖分局位於大湖鄉中正路?", "correct_answer": true },
-  { "id": 127, "question": "苗栗縣警察局通霄分局位於通霄鎮信義路?", "correct_answer": true },
-  { "id": 128, "question": "大湖火車站是屬於苗栗縣行政區域?", "correct_answer": false },
-  { "id": 129, "question": "泰安火車站是屬於苗栗縣行政區域?", "correct_answer": false },
-  { "id": 130, "question": "雪霸國家公園管理處位於苗栗縣大湖鄉與泰安鄉交界處?", "correct_answer": true }
+  {
+    "id": 1,
+    "question": "出礦坑位於苗栗縣公館鄉開礦村?",
+    "correct_answer": true
+  },
+  {
+    "id": 2,
+    "question": "苗栗市貓貍山公園,因山上立有羅福星銅像,故又名福星山。",
+    "correct_answer": true
+  },
+  {
+    "id": 3,
+    "question": "「龍騰斷橋」因位於苗栗縣三義鄉魚藤坪段所以又名魚藤坪斷橋?",
+    "correct_answer": true
+  },
+  {
+    "id": 4,
+    "question": "向天湖位於苗栗縣南庄鄉?",
+    "correct_answer": true
+  },
+  {
+    "id": 5,
+    "question": "苗栗縣後龍鎮十班坑位於台1線與119縣道交接處?",
+    "correct_answer": false
+  },
+  {
+    "id": 6,
+    "question": "苗栗縣龍昇湖位於造橋鄉西側,又名「大潭埤」,毗鄰頭屋鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 7,
+    "question": "苗栗縣象山孔廟位於頭屋鄉明德村,屬於頭屋鄉的四大風景區之一?",
+    "correct_answer": false
+  },
+  {
+    "id": 8,
+    "question": "台灣油礦陳列館位於苗栗縣公館鄉開礦村?",
+    "correct_answer": true
+  },
+  {
+    "id": 9,
+    "question": "西部濱海快速道路編號為台1線?",
+    "correct_answer": false
+  },
+  {
+    "id": 10,
+    "question": "國道1號高速公路在苗栗縣有設頭份交流道?",
+    "correct_answer": true
+  },
+  {
+    "id": 11,
+    "question": "國道3號高速公路在苗栗縣有設西湖交流道?",
+    "correct_answer": true
+  },
+  {
+    "id": 12,
+    "question": "國道3號高速公路在苗栗縣後龍鎮設有交流道?",
+    "correct_answer": true
+  },
+  {
+    "id": 13,
+    "question": "苗栗縣賽夏族傳統祭典巴斯達隘〈矮靈祭〉每年舉辦一次?",
+    "correct_answer": false
+  },
+  {
+    "id": 14,
+    "question": "縱貫鐵路在苗栗縣頭份鎮有設火車站?",
+    "correct_answer": false
+  },
+  {
+    "id": 15,
+    "question": "苗栗縣昭忠塔座落於大湖鄉靜湖村?",
+    "correct_answer": true
+  },
+  {
+    "id": 16,
+    "question": "交通部公路總局新竹區監理所苗栗監理站座落於頭份市?",
+    "correct_answer": false
+  },
+  {
+    "id": 17,
+    "question": "苗栗縣沿海除了火力發電廠外還有風力發電?",
+    "correct_answer": true
+  },
+  {
+    "id": 18,
+    "question": "苗栗縣卓蘭鎮與台中市石岡區交界?",
+    "correct_answer": false
+  },
+  {
+    "id": 19,
+    "question": "苗栗縣泰安鄉與新竹縣五峰鄉交界?",
+    "correct_answer": true
+  },
+  {
+    "id": 20,
+    "question": "苗栗縣新埔火車站位於後龍鎮?",
+    "correct_answer": false
+  },
+  {
+    "id": 21,
+    "question": "苗栗縣台72線又名東西向快速道路?",
+    "correct_answer": true
+  },
+  {
+    "id": 22,
+    "question": "苗栗市龜山大橋跨越在南勢溪上?",
+    "correct_answer": false
+  },
+  {
+    "id": 23,
+    "question": "苗栗縣內的台13線又名尖豐公路?",
+    "correct_answer": true
+  },
+  {
+    "id": 24,
+    "question": "苗栗縣政府座落於竹南鎮內?",
+    "correct_answer": false
+  },
+  {
+    "id": 25,
+    "question": "苗栗縣內的台1線以行經沿海鄉鎮為主?",
+    "correct_answer": true
+  },
+  {
+    "id": 26,
+    "question": "苗栗縣內台6線未經過苗栗市?",
+    "correct_answer": false
+  },
+  {
+    "id": 27,
+    "question": "苗栗縣內台6線是東西向的道路?",
+    "correct_answer": true
+  },
+  {
+    "id": 28,
+    "question": "苗栗縣內台61線以行經山線鄉鎮(市)為主?",
+    "correct_answer": false
+  },
+  {
+    "id": 29,
+    "question": "苗栗縣內台6線又稱後汶公路?",
+    "correct_answer": true
+  },
+  {
+    "id": 30,
+    "question": "從苗栗縣豐富火車站前往外埔漁港可經由119縣道前往?",
+    "correct_answer": false
+  },
+  {
+    "id": 31,
+    "question": "從苗栗縣三義火車站前往勝興火車站可經由苗56線前往?",
+    "correct_answer": true
+  },
+  {
+    "id": 32,
+    "question": "從苗栗縣銅鑼鄉亦可經由128縣道到三義鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 33,
+    "question": "苗栗縣蘭勢大橋跨建在大甲溪上?",
+    "correct_answer": false
+  },
+  {
+    "id": 34,
+    "question": "苗栗縣130縣道是南北向的道路?",
+    "correct_answer": false
+  },
+  {
+    "id": 35,
+    "question": "苗栗縣124縣道第二段是南北向的道路?",
+    "correct_answer": true
+  },
+  {
+    "id": 36,
+    "question": "苗栗縣共有2條國道經過,分別是國道1號及國道2號?",
+    "correct_answer": false
+  },
+  {
+    "id": 37,
+    "question": "苗栗縣共有2條東西向省道,分別是台6線及台72線?",
+    "correct_answer": true
+  },
+  {
+    "id": 38,
+    "question": "苗栗縣124甲縣道又名東側引道?",
+    "correct_answer": true
+  },
+  {
+    "id": 39,
+    "question": "苗栗縣台1己線是台13甲線與台6線的聯絡道?",
+    "correct_answer": false
+  },
+  {
+    "id": 40,
+    "question": "獅頭山位於苗栗三灣鄉、南庄鄉與新竹峨眉鄉交界處?",
+    "correct_answer": true
+  },
+  {
+    "id": 41,
+    "question": "苗栗縣124縣道是台1線及台13甲線的聯絡道之一?",
+    "correct_answer": false
+  },
+  {
+    "id": 42,
+    "question": "苗栗縣獅潭人習慣稱苗26-2線叫做錫隘隧道?",
+    "correct_answer": true
+  },
+  {
+    "id": 43,
+    "question": "苗栗縣126縣道是台1線、台13線及台6線的聯絡道?",
+    "correct_answer": false
+  },
+  {
+    "id": 44,
+    "question": "苗栗縣永和山水庫位於頭份市和三灣鄉永和村之間?",
+    "correct_answer": true
+  },
+  {
+    "id": 45,
+    "question": "苗栗縣龍山部落位於泰安鄉錦水村內?",
+    "correct_answer": true
+  },
+  {
+    "id": 46,
+    "question": "苗栗縣泰安鄉原住民屬於賽夏族群?",
+    "correct_answer": false
+  },
+  {
+    "id": 47,
+    "question": "苗栗縣定古蹟「十份崠茶亭」位於大湖鄉苗60線旁?",
+    "correct_answer": true
+  },
+  {
+    "id": 48,
+    "question": "苗栗市郵電街是因為有郵局和電力公司座落於旁而得名?",
+    "correct_answer": false
+  },
+  {
+    "id": 49,
+    "question": "苗栗縣長青谷風景區位於卓蘭鎮?",
+    "correct_answer": true
+  },
+  {
+    "id": 50,
+    "question": "苗栗縣140縣道西北接台13線?",
+    "correct_answer": false
+  },
+  {
+    "id": 51,
+    "question": "苗栗縣苗52線道路是台13線及台3線的聯絡道之一?",
+    "correct_answer": true
+  },
+  {
+    "id": 52,
+    "question": "苗栗縣只有頭份市及竹南鎮有設工業區?",
+    "correct_answer": false
+  },
+  {
+    "id": 53,
+    "question": "苗栗縣一葉蘭主要的栽培區是在南庄鄉?",
+    "correct_answer": true
+  },
+  {
+    "id": 54,
+    "question": "鱒魚是苗栗縣三灣鄉特產之一?",
+    "correct_answer": false
+  },
+  {
+    "id": 55,
+    "question": "天仁茶文化館位於苗栗縣竹南鎮頂埔里,與新竹香山相毗鄰?",
+    "correct_answer": true
+  },
+  {
+    "id": 56,
+    "question": "苗栗縣華陶窯位於關刀山風景區內?",
+    "correct_answer": false
+  },
+  {
+    "id": 57,
+    "question": "苗栗縣馬拉邦山一共有天然湖、上湖及珠湖三個登山口?",
+    "correct_answer": true
+  },
+  {
+    "id": 58,
+    "question": "苗61線是通往苗栗縣泰安鄉中興村的道路?",
+    "correct_answer": true
+  },
+  {
+    "id": 59,
+    "question": "苗栗縣觀霧風景區可從泰安鄉開車前往?",
+    "correct_answer": false
+  },
+  {
+    "id": 60,
+    "question": "苗栗縣獅潭鄉可走苗65線前往泰安鄉?",
+    "correct_answer": true
+  },
+  {
+    "id": 61,
+    "question": "苗66線在苗栗縣獅潭鄉又稱為大東勢道路?",
+    "correct_answer": true
+  },
+  {
+    "id": 62,
+    "question": "苗栗市漁市場位於台13線旁?",
+    "correct_answer": false
+  },
+  {
+    "id": 63,
+    "question": "苗栗縣南庄鄉居民有客、閩、賽夏、泰雅四個族群?",
+    "correct_answer": true
+  },
+  {
+    "id": 64,
+    "question": "苗栗縣火力發電廠座落於苑裡鎮海邊?",
+    "correct_answer": false
+  },
+  {
+    "id": 65,
+    "question": "苗栗縣客屬大橋是台72線通往119縣道的連絡道?",
+    "correct_answer": true
+  },
+  {
+    "id": 66,
+    "question": "苗栗市前往頭屋鄉曲洞村走頭屋大橋較為快捷?",
+    "correct_answer": false
+  },
+  {
+    "id": 67,
+    "question": "苗栗縣關刀山位於三義鄉東側與大湖鄉交界處?",
+    "correct_answer": true
+  },
+  {
+    "id": 68,
+    "question": "從苗栗市經公館鄉前往獅潭鄉走龜山大橋較為快捷?",
+    "correct_answer": false
+  },
+  {
+    "id": 69,
+    "question": "苗栗市經國路又稱外環市道路?",
+    "correct_answer": true
+  },
+  {
+    "id": 70,
+    "question": "苗栗縣三義鄉行政區域中有大坪村?",
+    "correct_answer": false
+  },
+  {
+    "id": 71,
+    "question": "苗栗縣三義鄉行政區域中有雙潭村?",
+    "correct_answer": true
+  },
+  {
+    "id": 72,
+    "question": "苗栗縣大山火車站是山線鐵路車站之一?",
+    "correct_answer": false
+  },
+  {
+    "id": 73,
+    "question": "苗栗縣新埔火車站是海線鐵路車站之一?",
+    "correct_answer": true
+  },
+  {
+    "id": 74,
+    "question": "苗栗縣台72線沿途有經過西湖鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 75,
+    "question": "苗栗縣台72線沿途有經過苗栗市?",
+    "correct_answer": true
+  },
+  {
+    "id": 76,
+    "question": "苗栗縣121縣道沿途有經過三義鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 77,
+    "question": "苗栗縣130縣道沿途有經過三義鄉?",
+    "correct_answer": true
+  },
+  {
+    "id": 78,
+    "question": "苗栗縣三角湖風景區位於泰安鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 79,
+    "question": "苗栗縣通霄西濱海洋生態教育園區位於通霄海水浴場內?",
+    "correct_answer": true
+  },
+  {
+    "id": 80,
+    "question": "苗栗縣后厝龍鳳宮奠基於頭份市龍鳳里後厝仔?",
+    "correct_answer": false
+  },
+  {
+    "id": 81,
+    "question": "苗栗縣享有「水果王國」美稱的鄉鎮是卓蘭鎮?",
+    "correct_answer": true
+  },
+  {
+    "id": 82,
+    "question": "苗栗縣將軍乳品製造廠位於西湖鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 83,
+    "question": "苗栗縣蛇窯位於竹南鎮?",
+    "correct_answer": true
+  },
+  {
+    "id": 84,
+    "question": "從苗栗縣南庄鄉市區前往東河、鹿場可走苗24線?",
+    "correct_answer": false
+  },
+  {
+    "id": 85,
+    "question": "苗栗縣苗22縣又名永鳴道路是頭屋鄉通往獅潭鄉的道路之一?",
+    "correct_answer": true
+  },
+  {
+    "id": 86,
+    "question": "苗栗縣台72線銅鑼交流道銜接126縣道?",
+    "correct_answer": false
+  },
+  {
+    "id": 87,
+    "question": "苗栗縣台72線可銜接台13甲線?",
+    "correct_answer": true
+  },
+  {
+    "id": 88,
+    "question": "苗栗縣台72線公館交流道銜接台6線?",
+    "correct_answer": true
+  },
+  {
+    "id": 89,
+    "question": "苗栗縣加里山位於泰安鄉內?",
+    "correct_answer": false
+  },
+  {
+    "id": 90,
+    "question": "苗栗縣紅樹林生態保護區位於竹南鎮?",
+    "correct_answer": true
+  },
+  {
+    "id": 91,
+    "question": "苗栗縣挑鹽古道位於銅鑼鄉與三義鄉之間?",
+    "correct_answer": false
+  },
+  {
+    "id": 92,
+    "question": "苗栗縣台72線在頭屋鄉設有2個交流道?",
+    "correct_answer": true
+  },
+  {
+    "id": 93,
+    "question": "苗栗縣秋茂園座落於苑裡鎮沿海地區?",
+    "correct_answer": false
+  },
+  {
+    "id": 94,
+    "question": "苗栗縣國立臺灣工藝研究所位於苗栗市水源里?",
+    "correct_answer": true
+  },
+  {
+    "id": 95,
+    "question": "苗栗縣臺糖畜產研究所座落於頭份鎮?",
+    "correct_answer": false
+  },
+  {
+    "id": 96,
+    "question": "苗栗縣育達商業科技大學座落於台1線旁?",
+    "correct_answer": true
+  },
+  {
+    "id": 97,
+    "question": "苗栗縣計程車駕駛公會職業工會位於竹南鎮?",
+    "correct_answer": false
+  },
+  {
+    "id": 98,
+    "question": "苗栗縣佛光山大明寺座落苗栗市經國路旁?",
+    "correct_answer": true
+  },
+  {
+    "id": 99,
+    "question": "苗栗市財團法人佛教慈濟慈善事業基金會位於中山路?",
+    "correct_answer": false
+  },
+  {
+    "id": 100,
+    "question": "苗栗縣私立君毅高中座落於竹南鎮?",
+    "correct_answer": true
+  },
+  {
+    "id": 101,
+    "question": "交通部觀光局參山國王風景區管理處位於苗栗縣頭份鎮?",
+    "correct_answer": false
+  },
+  {
+    "id": 102,
+    "question": "苗栗市戶政事務所位於至公路旁?",
+    "correct_answer": true
+  },
+  {
+    "id": 103,
+    "question": "苗栗縣泰安鄉清安舊名「洗水坑」,今泰安鄉行政中心所在地?",
+    "correct_answer": true
+  },
+  {
+    "id": 104,
+    "question": "苗栗縣頭份市地政事務所位於該鎮忠孝二路旁?",
+    "correct_answer": false
+  },
+  {
+    "id": 105,
+    "question": "苗栗縣竹南鎮戶政事務所位於該鎮中正路旁?",
+    "correct_answer": true
+  },
+  {
+    "id": 106,
+    "question": "有乘客老人要前往苗栗泰安鄉「長橋」您應開往該鄉的士林村?",
+    "correct_answer": false
+  },
+  {
+    "id": 107,
+    "question": "苗栗縣政府縣定歷史建築「重光診所」座落於銅鑼鄉銅鑼村內?",
+    "correct_answer": true
+  },
+  {
+    "id": 108,
+    "question": "苗栗縣泰安鄉梅園村因梅樹甚多盛產梅子得名?",
+    "correct_answer": true
+  },
+  {
+    "id": 109,
+    "question": "苗栗縣竹南河濱自然公園位於後龍溪出海口北岸?",
+    "correct_answer": false
+  },
+  {
+    "id": 110,
+    "question": "苗栗縣大湖草莓季:從每年12月至次年4月底為盛產期?",
+    "correct_answer": true
+  },
+  {
+    "id": 111,
+    "question": "於苗栗縣頭份市因違規被拖吊車輛，現均移置於苗栗拖吊保管場內？",
+    "correct_answer": false
+  },
+  {
+    "id": 112,
+    "question": "從苗栗縣大湖鄉南湖村經坪林到卓蘭鎮可走苗46線?",
+    "correct_answer": false
+  },
+  {
+    "id": 113,
+    "question": "從苗栗縣銅鑼鄉老雞隆經出礦坑、觀音山、芎蕉坑到大湖鄉下街可走苗57線?",
+    "correct_answer": true
+  },
+  {
+    "id": 114,
+    "question": "苗栗縣金龍窯座落在西湖鄉五湖村內?",
+    "correct_answer": true
+  },
+  {
+    "id": 115,
+    "question": "獅頭山勸化堂座落於苗栗縣三灣鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 116,
+    "question": "苗栗縣台1己縣又稱頭份聯絡道?",
+    "correct_answer": false
+  },
+  {
+    "id": 117,
+    "question": "苗栗縣皇家高爾夫球場位於頭屋鄉內?",
+    "correct_answer": true
+  },
+  {
+    "id": 118,
+    "question": "苗栗縣泰安鄉所有行政區均列入雪霸國家公園範圍內?",
+    "correct_answer": false
+  },
+  {
+    "id": 119,
+    "question": "苗栗縣頭屋鄉北邊以造橋鄉為鄰?",
+    "correct_answer": true
+  },
+  {
+    "id": 120,
+    "question": "苗栗縣西湖鄉是該縣有臨海鄉鎮之一?",
+    "correct_answer": false
+  },
+  {
+    "id": 121,
+    "question": "苗栗縣沿海鄉鎮以閩南人居多,山線以客家人居多?",
+    "correct_answer": true
+  },
+  {
+    "id": 122,
+    "question": "苗栗縣頭份市為該縣米粉主要生產地?",
+    "correct_answer": true
+  },
+  {
+    "id": 123,
+    "question": "苗栗縣119縣道沿途有經過該縣西湖鄉?",
+    "correct_answer": true
+  },
+  {
+    "id": 124,
+    "question": "苗栗縣124縣道沿途有經過該縣銅鑼鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 125,
+    "question": "苗栗縣126縣道沿途有經過該縣頭屋鄉?",
+    "correct_answer": true
+  },
+  {
+    "id": 126,
+    "question": "苗栗縣128縣道沿途有經過該縣頭份鎮?",
+    "correct_answer": false
+  },
+  {
+    "id": 127,
+    "question": "苗栗縣140縣道沿途有經過該縣苑裡鎮?",
+    "correct_answer": true
+  },
+  {
+    "id": 128,
+    "question": "台1線沿途有經過苗栗縣三灣鄉?",
+    "correct_answer": false
+  },
+  {
+    "id": 129,
+    "question": "台13線沿途有經過苗栗縣頭份市?",
+    "correct_answer": true
+  },
+  {
+    "id": 130,
+    "question": "國道1號高速公路在苗栗縣有設頭屋交流道?",
+    "correct_answer": true
+  }
 ]

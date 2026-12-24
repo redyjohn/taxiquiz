@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "question": "後壁湖漁港位於恆春鎮,是台灣最南端的漁港。",
-    "correct_answer": true
+    "question": "後壁湖漁港位於恆春鎮，是台灣最南端的漁港",
+    "correct_answer": false
   },
   {
     "id": 2,
@@ -86,7 +86,7 @@
   },
   {
     "id": 18,
-    "question": "行政院衛生署屏東醫院位於屏東市民生路、自由路口。",
+    "question": "衛生福利部屏東醫院位於屏東市民生路、自由路口。",
     "correct_answer": false
   },
   {
@@ -121,22 +121,22 @@
   },
   {
     "id": 25,
-    "question": "屏東縣西側的重要橋樑有國道 3 號(斜張橋)、省道台 1 號(高屏大橋)、台 22 號(里嶺大橋)、台 88 號(萬大大橋)。",
+    "question": "屏東縣西側的重要橋樑有國道3號(斜張橋)、省道台1號(高屏大橋)、台22號(里嶺大橋)、台88號(萬大大橋)。",
     "correct_answer": true
   },
   {
     "id": 26,
-    "question": "屏東縣北側重要橋樑有省道台 3 線(里港大橋)、縣道 181 (高美大橋)。",
+    "question": "屏東縣北側重要橋樑有省道台3線(里港大橋)、縣道181(高美大橋)。",
     "correct_answer": true
   },
   {
     "id": 27,
-    "question": "屏北路網大致以都會平原區的屏東市區為中心,有略呈輻射狀路網之東西向省道台 24線,及略呈南北向的省道台 1線、台 3 號與台 27 號。",
+    "question": "屏北路網大致以都會平原區的屏東市區為中心,有略呈輻射狀路網之東西向省道台24線,及略呈南北向的省道台1線、台3號與台27號。",
     "correct_answer": true
   },
   {
     "id": 28,
-    "question": "屏南路網大致以半島地區為主,由省道台17線北接台 1線為主幹,串聯屏北與屏南路網。",
+    "question": "屏南路網大致以半島地區為主,由省道台17線北接台1線為主幹,串聯屏北與屏南路網。",
     "correct_answer": false
   },
   {
@@ -171,7 +171,7 @@
   },
   {
     "id": 35,
-    "question": "屏東科技大學校址位於長治鄉內。",
+    "question": "國立屏東科技大學校址位於長治鄉內。",
     "correct_answer": false
   },
   {
@@ -181,12 +181,12 @@
   },
   {
     "id": 37,
-    "question": "屏東中山公園位於中華路與公園路交接口處,園內森木蓊鬱、溪流潺潺、假山岩石交疊並列。",
+    "question": "屏東公園位於中華路與公園路交接口處",
     "correct_answer": true
   },
   {
     "id": 38,
-    "question": "賽嘉航空運動公園位於霧台鄉賽嘉村。",
+    "question": "賽嘉無動力飛行傘場位於霧台鄉賽嘉村。",
     "correct_answer": false
   },
   {
@@ -251,7 +251,7 @@
   },
   {
     "id": 51,
-    "question": "8大森林博覽樂園位於屏東縣潮州鎮,是全台唯一國寶級桃花心木平地森林遊樂區。",
+    "question": "8大森林樂園位於屏東縣潮州鎮",
     "correct_answer": true
   },
   {
@@ -291,12 +291,12 @@
   },
   {
     "id": 59,
-    "question": "屏東教育大學位於內埔鄉學府路。",
+    "question": "國立屏東大學位於內埔鄉學府路。",
     "correct_answer": false
   },
   {
     "id": 60,
-    "question": "屏東大學位址在屏東市民生東路。",
+    "question": "國立屏東大學位址在屏東市民生路。",
     "correct_answer": true
   },
   {
@@ -306,7 +306,7 @@
   },
   {
     "id": 62,
-    "question": "美和技術學院位置在內埔鄉屏光路台1線上。",
+    "question": "美和科技大學位置在內埔鄉屏光路台1線上。",
     "correct_answer": true
   },
   {
@@ -366,12 +366,12 @@
   },
   {
     "id": 74,
-    "question": "前往北大武山,可從萬巒鄉轉泰武鄉,由泰武鄉的佳平村入山。",
+    "question": "前往北大武山,可從萬巒鄉轉泰武鄉,由泰武鄉的佳平村入山",
     "correct_answer": true
   },
   {
     "id": 75,
-    "question": "屏東縣警察位於屏東市永福路上媽祖廟前。",
+    "question": "屏東縣警察局位於屏東市永福路上媽祖廟前。",
     "correct_answer": false
   },
   {
@@ -526,7 +526,7 @@
   },
   {
     "id": 106,
-    "question": "由楓港沿台26線南向可達墾丁、鵝鑾鼻至東部海岸。",
+    "question": "由楓港沿台26線南向可達墾丁、鵝鑾鼻至東部海岸",
     "correct_answer": true
   },
   {
@@ -546,172 +546,277 @@
   },
   {
     "id": 110,
-    "question": "屏東市瑞光路夜市位於大連路上,南北小吃雜貨包羅萬象。",
-    "correct_answer": false
-  },
-  {
-    "id": 111,
     "question": "屏東市西市場位於和平路上。",
     "correct_answer": true
   },
   {
-    "id": 112,
+    "id": 111,
     "question": "屏東市北區市場位於中正路、公勤二街口。",
     "correct_answer": true
   },
   {
-    "id": 113,
+    "id": 112,
     "question": "屏東市公所位於台糖街上。",
     "correct_answer": true
   },
   {
-    "id": 114,
+    "id": 113,
     "question": "屏東縣衛生局位於屏東市自由路上鄰屏東縣環保局。",
     "correct_answer": false
   },
   {
-    "id": 115,
+    "id": 114,
     "question": "屏東縣環保局位於屏東市自由路上鄰屏東醫院。",
     "correct_answer": false
   },
   {
-    "id": 116,
+    "id": 115,
     "question": "屏東縣勞工局位於屏東市自由路上鄰忠烈祠。",
     "correct_answer": true
   },
   {
-    "id": 117,
+    "id": 116,
     "question": "明正國中位於屏東市大連、自由路口。",
     "correct_answer": true
   },
   {
-    "id": 118,
+    "id": 117,
     "question": "至正國中位於屏東市北興里公裕街。",
     "correct_answer": true
   },
   {
-    "id": 119,
+    "id": 118,
     "question": "中正國中位於屏東市大連、自由路口。",
     "correct_answer": false
   },
   {
-    "id": 120,
+    "id": 119,
     "question": "陸興中學位於屏東市廣東路、民學路口。",
     "correct_answer": true
   },
   {
-    "id": 121,
+    "id": 120,
     "question": "鶴聲國中位於屏東市清溪里大武路上。",
     "correct_answer": true
   },
   {
-    "id": 122,
+    "id": 121,
     "question": "屏東中學位於屏東市忠孝路上鄰廣東路口。",
     "correct_answer": true
   },
   {
-    "id": 123,
+    "id": 122,
     "question": "屏東高工位址在屏東市建國路上近復興路口。",
     "correct_answer": true
   },
   {
-    "id": 124,
+    "id": 123,
     "question": "私立民生家商位於屏東市歸心里歸仁路上。",
     "correct_answer": false
   },
   {
-    "id": 125,
+    "id": 124,
     "question": "仁愛國小位址在屏東市興樂里仁愛路鄰屏東女中。",
     "correct_answer": true
   },
   {
-    "id": 126,
+    "id": 125,
     "question": "屏東市忠孝國小位於屏東市忠孝路上。",
     "correct_answer": false
   },
   {
-    "id": 127,
+    "id": 126,
     "question": "屏東警察分局民和派出所位址在民生路、廣東路口。",
     "correct_answer": true
   },
   {
-    "id": 128,
+    "id": 127,
     "question": "屏東警察分局民生派出所位址在民生路、廣東路口。",
     "correct_answer": false
   },
   {
-    "id": 129,
+    "id": 128,
     "question": "屏東警察分局民生派出所現址在民生路、仁愛路口。",
     "correct_answer": false
   },
   {
-    "id": 130,
+    "id": 129,
     "question": "屏東警察分局民族派出所現址在民族路、貴陽街口。",
     "correct_answer": true
   },
   {
-    "id": 131,
+    "id": 130,
     "question": "屏東警察分局崇蘭派出所現址在迪化街。",
     "correct_answer": true
   },
   {
-    "id": 132,
+    "id": 131,
     "question": "潮州警察分局現址在潮州鎮中山路上、潮州中學對面。",
     "correct_answer": true
   },
   {
-    "id": 133,
+    "id": 132,
     "question": "東港警察分局現址在東港鎮船頭路、中山路口。",
-    "correct_answer": true
+    "correct_answer": false
   },
   {
-    "id": 134,
+    "id": 133,
     "question": "里港警察分局現址在東港鎮沿海路、中山路口。",
     "correct_answer": false
   },
   {
-    "id": 135,
+    "id": 134,
     "question": "枋寮分局位址在枋寮鄉枋寮村中興路、枋寮火車站前路上。",
     "correct_answer": true
   },
   {
-    "id": 136,
+    "id": 135,
     "question": "屏東市復興圖書館位址在屏東市建南路上。",
     "correct_answer": true
   },
   {
-    "id": 137,
+    "id": 136,
     "question": "屏東市復興圖書館位址在屏東市復興路上。",
     "correct_answer": false
   },
   {
-    "id": 138,
-    "question": "中正藝術館位址在屏東市和平路、大同國中旁。",
+    "id": 137,
+    "question": "屏東榮民總醫院位於崇武里榮總東路",
     "correct_answer": true
   },
   {
-    "id": 139,
-    "question": "中正圖書館位於縣府文化局地址在屏東市公園路東側、仁愛路口。",
+    "id": 138,
+    "question": "屏東縣立圖書館總館位於縣府文化局地址在屏東市公園路東側、仁愛路口。",
     "correct_answer": false
   },
   {
-    "id": 140,
+    "id": 139,
     "question": "中正藝術館位址在屏東市和平路、明正國中旁。",
     "correct_answer": false
   },
   {
-    "id": 141,
+    "id": 140,
     "question": "中正藝術館位址在屏東市和平路、大同國中旁。",
     "correct_answer": true
   },
   {
-    "id": 142,
+    "id": 141,
     "question": "縣立中正棒球場位址在屏東市和生路、復興路口。",
     "correct_answer": false
   },
   {
-    "id": 143,
+    "id": 142,
     "question": "屏東地方法院現址在屏東市棒球路上。",
+    "correct_answer": true
+  },
+  {
+    "id": 143,
+    "question": "里港鄉境內有台3線、台22線及國道3號里港交流道。",
+    "correct_answer": true
+  },
+  {
+    "id": 144,
+    "question": "枋山鄉北臨枋寮鄉，東鄰獅子鄉與春日鄉，西濱臺灣海峽，南接車城鄉。",
+    "correct_answer": true
+  },
+  {
+    "id": 145,
+    "question": "佳冬鄉位於屏東平原南部、林邊溪出海口左岸，東鄰枋寮鄉，西北連林邊鄉，西南瀕台灣海峽。",
+    "correct_answer": true
+  },
+  {
+    "id": 146,
+    "question": "春日鄉是一個沒有公路客運連接車站行駛的鄉鎮，旅客一定要自駕前往才行。可於高鐵新左營站或台鐵屏東站租貸機車或汽車前往，移動上也較為方便。",
+    "correct_answer": true
+  },
+  {
+    "id": 147,
+    "question": "國道1號接台88線快速道路，下竹田交流道左轉接台1線轉接屏189縣道再轉接屏112縣道可進入新來義社區。",
+    "correct_answer": true
+  },
+  {
+    "id": 148,
+    "question": "探索屏東縣牡丹鄉從台1線轉入車城後接200縣道，沿途可依序走訪石門古戰場、牡丹水庫、東源水上草原、高士神社以及旭海溫泉與旭海草原，山海交織景色絕美。",
+    "correct_answer": false
+  },
+  {
+    "id": 149,
+    "question": "國立屏東中學、高雄區屏東監理站、台電屏東營業處都在忠孝路。",
+    "correct_answer": true
+  },
+  {
+    "id": 150,
+    "question": "台1線台9線與台26線在楓港一帶緊密相連，是往返屏東、高雄、台東（南迴）以及墾丁的重要交通樞紐。",
+    "correct_answer": true
+  },
+  {
+    "id": 151,
+    "question": "國軍高雄總醫院屏東分院在屏東市榮總東路1號。",
+    "correct_answer": false
+  },
+  {
+    "id": 152,
+    "question": "恆基醫療財團法人恆春基督教醫院位於恆春鎮恆西路。",
+    "correct_answer": true
+  },
+  {
+    "id": 153,
+    "question": "臺灣屏東地方檢察署在永安里棒球路。",
+    "correct_answer": true
+  },
+  {
+    "id": 154,
+    "question": "屏東縣選舉委員會在自由路上。",
+    "correct_answer": false
+  },
+  {
+    "id": 155,
+    "question": "財政部國有財產署南區分署屏東辦事處在林森路上。",
+    "correct_answer": true
+  },
+  {
+    "id": 156,
+    "question": "法務部矯正署屏東監獄位於內埔鄉",
+    "correct_answer": false
+  },
+  {
+    "id": 157,
+    "question": "國立屏科實驗高級中等學校位於屏東市六塊厝",
+    "correct_answer": true
+  },
+  {
+    "id": 158,
+    "question": "台17線，又稱西部濱海公路，終至屏東縣枋寮鄉水底寮（接台1線）。",
+    "correct_answer": true
+  },
+  {
+    "id": 159,
+    "question": "台88線（東西向快速公路高雄潮州線），西起高雄市鳳山區（銜接國道一號五甲系統交流道），東至屏東縣竹田鄉（銜接國道三號竹田系統交流道／端點）。",
+    "correct_answer": true
+  },
+  {
+    "id": 160,
+    "question": "台3線省道由北往南走，會先經過高雄市內門區、旗山區，接著才進入屏東縣的里港鄉、九如鄉，最後抵達終點屏東市。",
+    "correct_answer": true
+  },
+  {
+    "id": 161,
+    "question": "屏東縣境內的台9線即為著名的南迴公路路段，起點由屏東縣枋山鄉楓港（與台1線銜接）出發，行經獅子鄉（如草埔、雙流、丹路等），並透過安朔草埔段（南迴改）穿過中央山脈銜接至臺東縣達仁鄉。",
+    "correct_answer": true
+  },
+  {
+    "id": 162,
+    "question": "屏東縣境內的台9線即為著名的南迴公路路段，台9乙線也在屏東縣境內。",
+    "correct_answer": false
+  },
+  {
+    "id": 163,
+    "question": "屏東市中正國民小學位於屏東市中正路上。",
+    "correct_answer": false
+  },
+  {
+    "id": 164,
+    "question": "屏東市忠孝國民小學位於建豐路上。",
     "correct_answer": true
   }
 ]

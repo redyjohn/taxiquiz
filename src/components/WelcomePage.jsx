@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import SEOHead from './SEOHead'
 import { getAllArticlesWithSummary } from '../data/guideArticles'
+import { QUESTION_BANK_UPDATED } from '../data/questionBankMeta'
 import UiIcon from './UiIcon'
 import './WelcomePage.css'
 
@@ -16,6 +17,7 @@ function WelcomePage({ onNavigate }) {
       <header className="welcome-header">
         <p className="site-branding">計程車執業登記證題庫練習</p>
         <p className="welcome-subtitle">2026 最新全台地理與法規模擬測驗</p>
+        <p className="welcome-bank-updated">題庫更新日期：{QUESTION_BANK_UPDATED}</p>
 
         <article className="guide-article">
           <h1>2026 年計程車執業登記證考照全攻略：制度概況與準備指南</h1>
@@ -41,7 +43,7 @@ function WelcomePage({ onNavigate }) {
 
           <h3>為什麼選擇本站練習？</h3>
           <p>
-            本系統收錄 2026 年全台 22 個縣市的最新題庫，包含法規選擇題 293 題、是非題 284 題，以及各考區數千題地理環境題目。透過模擬測驗與即時答題反饋，我們協助司機大哥精準掌握考試重點，大幅提升一次考取機率，縮短進入執業市場的等待期。
+            本系統收錄 2026 年全台 22 個縣市的最新題庫，包含法規選擇題 288 題、是非題 277 題，以及各考區數千題地理環境題目。透過模擬測驗與即時答題反饋，我們協助司機大哥精準掌握考試重點，大幅提升一次考取機率，縮短進入執業市場的等待期。
           </p>
           <p>
             使用前請至「內政部警政署計程車駕駛人服務網」下載最新題庫核對，如有錯誤歡迎來信：<a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>，祝大家金榜題名。

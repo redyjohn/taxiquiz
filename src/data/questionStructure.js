@@ -80,8 +80,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 115,
-          "label": "101-115題"
+          "end": 140,
+          "label": "101-140題"
         }
       ],
       "苗栗縣": [
@@ -153,8 +153,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 102,
-          "label": "101-102題"
+          "end": 101,
+          "label": "101-101題"
         }
       ],
       "雲林縣": [
@@ -170,8 +170,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 143,
-          "label": "101-143題"
+          "end": 142,
+          "label": "101-142題"
         }
       ],
       "嘉義市": [
@@ -204,8 +204,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 150,
-          "label": "101-150題"
+          "end": 149,
+          "label": "101-149題"
         }
       ],
       "台南市": [
@@ -231,13 +231,8 @@ export const questionStructure = {
         },
         {
           "start": 201,
-          "end": 250,
-          "label": "201-250題"
-        },
-        {
-          "start": 251,
-          "end": 253,
-          "label": "251-253題"
+          "end": 249,
+          "label": "201-249題"
         }
       ],
       "高雄市": [
@@ -263,8 +258,8 @@ export const questionStructure = {
         },
         {
           "start": 201,
-          "end": 219,
-          "label": "201-219題"
+          "end": 217,
+          "label": "201-217題"
         }
       ],
       "屏東縣": [
@@ -280,8 +275,13 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 148,
-          "label": "101-148題"
+          "end": 150,
+          "label": "101-150題"
+        },
+        {
+          "start": 151,
+          "end": 163,
+          "label": "151-163題"
         }
       ],
       "台東縣": [
@@ -430,8 +430,8 @@ export const questionStructure = {
         },
         {
           "start": 51,
-          "end": 78,
-          "label": "51-78題"
+          "end": 77,
+          "label": "51-77題"
         }
       ],
       "桃園市": [
@@ -476,8 +476,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 129,
-          "label": "101-129題"
+          "end": 136,
+          "label": "101-136題"
         }
       ],
       "苗栗縣": [
@@ -561,8 +561,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 148,
-          "label": "101-148題"
+          "end": 146,
+          "label": "101-146題"
         }
       ],
       "嘉義市": [
@@ -595,8 +595,8 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 150,
-          "label": "101-150題"
+          "end": 148,
+          "label": "101-148題"
         }
       ],
       "台南市": [
@@ -622,8 +622,8 @@ export const questionStructure = {
         },
         {
           "start": 201,
-          "end": 250,
-          "label": "201-250題"
+          "end": 246,
+          "label": "201-246題"
         }
       ],
       "高雄市": [
@@ -649,8 +649,8 @@ export const questionStructure = {
         },
         {
           "start": 201,
-          "end": 243,
-          "label": "201-243題"
+          "end": 239,
+          "label": "201-239題"
         }
       ],
       "屏東縣": [
@@ -666,8 +666,13 @@ export const questionStructure = {
         },
         {
           "start": 101,
-          "end": 143,
-          "label": "101-143題"
+          "end": 150,
+          "label": "101-150題"
+        },
+        {
+          "start": 151,
+          "end": 164,
+          "label": "151-164題"
         }
       ],
       "台東縣": [
@@ -828,8 +833,8 @@ export const questionStructure = {
         },
         {
           "start": 251,
-          "end": 293,
-          "label": "251-293題"
+          "end": 288,
+          "label": "251-288題"
         }
       ]
     },
@@ -862,8 +867,8 @@ export const questionStructure = {
         },
         {
           "start": 251,
-          "end": 284,
-          "label": "251-284題"
+          "end": 277,
+          "label": "251-277題"
         }
       ]
     },

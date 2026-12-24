@@ -16,7 +16,7 @@ function countQuestions(filePath) {
   try {
     const data = JSON.parse(fs.readFileSync(filePath, 'utf8'))
     const arr = Array.isArray(data) ? data : (data.questions || [])
-    return arr.length
+    return arr.reduce((max, q) => Math.max(max, Number(q.id) || 0), 0)
   } catch (e) {
     return 0
   }
@@ -71,7 +71,7 @@ const newStructure = {
         { start: 101, end: 150, label: "101-150題" },
         { start: 151, end: 200, label: "151-200題" },
         { start: 201, end: 250, label: "201-250題" },
-        { start: 251, end: 293, label: "251-293題" }
+        { start: 251, end: 288, label: "251-288題" }
       ]
     },
     是非題: {
@@ -81,7 +81,7 @@ const newStructure = {
         { start: 101, end: 150, label: "101-150題" },
         { start: 151, end: 200, label: "151-200題" },
         { start: 201, end: 250, label: "201-250題" },
-        { start: 251, end: 284, label: "251-284題" }
+        { start: 251, end: 277, label: "251-277題" }
       ]
     },
     模擬測驗: {

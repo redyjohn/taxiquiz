@@ -43,6 +43,12 @@
 .footer-disclaimer {
   color: #666;
   font-size: 0.8rem;
+  margin: 0 0 0.35rem;
+}
+
+.footer-bank-updated {
+  color: #888;
+  font-size: 0.8rem;
   margin: 0;
 }
 

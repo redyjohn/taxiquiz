@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { QUESTION_BANK_UPDATED } from '../data/questionBankMeta'
 import './Footer.css'
 
 function Footer() {
@@ -23,6 +24,9 @@ function Footer() {
         </p>
         <p className="footer-disclaimer">
           本站為個人經營之非官方網站，題庫來源為警政署及各縣市警察局公開題庫
+        </p>
+        <p className="footer-bank-updated">
+          題庫更新日期：{QUESTION_BANK_UPDATED}
         </p>
       </div>
     </footer>

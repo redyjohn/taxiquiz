@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": "新北地方法院三重簡易庭位於三重區重新路上",
+    "question": "新北地方法院三重簡易庭位於三重區重新路上。",
     "correct_answer": true
   },
   {
@@ -41,7 +41,7 @@
   },
   {
     "id": 9,
-    "question": "新北市三重區公所位於三重區市前街上",
+    "question": "新北市三重區公所位於三重區市前街上。",
     "correct_answer": false
   },
   {
@@ -51,22 +51,22 @@
   },
   {
     "id": 11,
-    "question": "土城區公所位置在土城區中華路一段",
+    "question": "土城區公所位置在土城區中華路一段。",
     "correct_answer": false
   },
   {
     "id": 12,
-    "question": "著名的鶯歌陶瓷博物館位於新北市鶯歌區文化路",
+    "question": "著名的鶯歌陶瓷博物館位於新北市鶯歌區文化路。",
     "correct_answer": true
   },
   {
     "id": 13,
-    "question": "新北地方檢察署位於土城區金城路",
+    "question": "新北地方檢察署位於土城區金城路。",
     "correct_answer": true
   },
   {
     "id": 14,
-    "question": "土城區擺接堡路可通往三峽區及板橋區",
+    "question": "土城區擺接堡路可通往三峽區及板橋區。",
     "correct_answer": true
   },
   {
@@ -76,17 +76,17 @@
   },
   {
     "id": 16,
-    "question": "中和區公所位於中和區連城路上",
+    "question": "中和區公所位於中和區連城路上。",
     "correct_answer": false
   },
   {
     "id": 17,
-    "question": "中和區調解委員會位於中和區中和路60號",
+    "question": "中和區調解委員會位於中和區中和路60號。",
     "correct_answer": false
   },
   {
     "id": 18,
-    "question": "國道3號中和交流道位於中和區中正路上",
+    "question": "國道3號中和交流道位於中和區中正路上。",
     "correct_answer": true
   },
   {
@@ -101,8 +101,8 @@
   },
   {
     "id": 21,
-    "question": "永和區河濱公園位於福和橋下",
-    "correct_answer": false
+    "question": "永和區河濱公園位於福和橋下。",
+    "correct_answer": true
   },
   {
     "id": 22,
@@ -111,7 +111,7 @@
   },
   {
     "id": 23,
-    "question": "永和區國父紀念館位於福和路上",
+    "question": "永和區國父紀念館位於福和路上。",
     "correct_answer": false
   },
   {
@@ -121,7 +121,7 @@
   },
   {
     "id": 25,
-    "question": "汐止區大同路一段上跨越基隆河的是北山大橋",
+    "question": "汐止區大同路一段上跨越基隆河的是北山大橋。",
     "correct_answer": true
   },
   {
@@ -136,7 +136,7 @@
   },
   {
     "id": 28,
-    "question": "汐止江北二橋連接大同路二段與汐萬路一段",
+    "question": "汐止江北二橋連接大同路二段與汐萬路一段。",
     "correct_answer": true
   },
   {
@@ -146,17 +146,17 @@
   },
   {
     "id": 30,
-    "question": "汐止區長青路位於五指山上",
+    "question": "汐止區長青路位於五指山上。",
     "correct_answer": true
   },
   {
     "id": 31,
-    "question": "板橋區公所位於府中路上",
+    "question": "板橋區公所位於府中路上。",
     "correct_answer": true
   },
   {
     "id": 32,
-    "question": "板橋區媽祖廟(慈惠宮)位於府中路上",
+    "question": "板橋區媽祖廟(慈惠宮)位於府中路上。",
     "correct_answer": true
   },
   {
@@ -166,57 +166,57 @@
   },
   {
     "id": 34,
-    "question": "著名的富基漁港位於新北市萬里區",
+    "question": "著名的富基漁港位於新北市萬里區。",
     "correct_answer": false
   },
   {
     "id": 35,
-    "question": "國立華僑高級中學位於板橋區大觀路上",
+    "question": "國立華僑高級中學位於板橋區大觀路上。",
     "correct_answer": true
   },
   {
     "id": 36,
-    "question": "著名的朱銘美術館位於新北市石門區",
+    "question": "著名的朱銘美術館位於新北市石門區。",
     "correct_answer": false
   },
   {
     "id": 37,
-    "question": "著名的翡翠灣位於新北市萬里區",
+    "question": "著名的翡翠灣位於新北市萬里區。",
     "correct_answer": true
   },
   {
     "id": 38,
-    "question": "新北市金山區公所位於中山路",
+    "question": "新北市金山區公所位於中山路。",
     "correct_answer": false
   },
   {
     "id": 39,
-    "question": "新北市萬里區公所位於忠勇路",
+    "question": "新北市萬里區公所位於忠勇路。",
     "correct_answer": false
   },
   {
     "id": 40,
-    "question": "新北市石門區公所位於中山路",
+    "question": "新北市石門區公所位於中山路。",
     "correct_answer": true
   },
   {
     "id": 41,
-    "question": "連接新北市金山區與淡水區道路為淡金公路",
+    "question": "連接新北市金山區與淡水區道路為淡金公路。",
     "correct_answer": true
   },
   {
     "id": 42,
-    "question": "著名的石門洞位於石門區中央路",
+    "question": "著名的石門洞位於石門區中央路。",
     "correct_answer": true
   },
   {
     "id": 43,
-    "question": "新北市政府文化局位於板橋區莊敬路上",
+    "question": "新北市政府文化局位於板橋區莊敬路上。",
     "correct_answer": false
   },
   {
     "id": 44,
-    "question": "板橋區遠東百貨位於漢生東路上",
+    "question": "板橋區遠東百貨位於漢生東路上。",
     "correct_answer": false
   },
   {
@@ -226,7 +226,7 @@
   },
   {
     "id": 46,
-    "question": "板橋區少年法庭位於漢生東路上",
+    "question": "板橋區少年法庭位於漢生東路上。",
     "correct_answer": false
   },
   {
@@ -236,17 +236,17 @@
   },
   {
     "id": 48,
-    "question": "新北市議會位於板橋區文化路上",
+    "question": "新北市議會位於板橋區文化路上。",
     "correct_answer": true
   },
   {
     "id": 49,
-    "question": "板橋區民間拖吊場位於莒光路上",
+    "question": "板橋區民間拖吊場位於莒光路上。",
     "correct_answer": false
   },
   {
     "id": 50,
-    "question": "淡水地區計程車車資應依規跳錶,另加收50元",
+    "question": "淡水地區計程車車資應依規跳錶,另加收50元。",
     "correct_answer": false
   },
   {
@@ -261,7 +261,7 @@
   },
   {
     "id": 53,
-    "question": "三芝區公所位於三芝區中正路上",
+    "question": "三芝區公所位於三芝區中正路上。",
     "correct_answer": false
   },
   {
@@ -271,17 +271,17 @@
   },
   {
     "id": 55,
-    "question": "新莊區思源路全線依規定均不可左轉",
+    "question": "新莊區思源路全線依規定均不可左轉。",
     "correct_answer": false
   },
   {
     "id": 56,
-    "question": "新店地政事務所在北新路上",
+    "question": "新店地政事務所在北新路上。",
     "correct_answer": true
   },
   {
     "id": 57,
-    "question": "烏來雲仙樂園在溫泉街",
+    "question": "烏來雲仙樂園在溫泉街。",
     "correct_answer": false
   },
   {
@@ -296,7 +296,7 @@
   },
   {
     "id": 60,
-    "question": "泰山巖位於泰山區內,建於明志路2段崎子腳山腰上。",
+    "question": "泰山巖位於泰山區內，建於明志路2段崎子腳山腰上。",
     "correct_answer": true
   },
   {
@@ -306,12 +306,12 @@
   },
   {
     "id": 62,
-    "question": "金字碑古道屬於淡蘭古道的一部份位於金山,同治六年(1867)臺灣總兵劉明燈北巡時,曾在此處刻字立碑人稱「金字碑」,歷史超過百三十年以上。",
+    "question": "金字碑古道屬於淡蘭古道的一部份位於金山，同治六年(1867)臺灣總兵劉明燈北巡時,曾在此處刻字立碑人稱「金字碑」,歷史超過百三十年以上。",
     "correct_answer": false
   },
   {
     "id": 63,
-    "question": "中山橋為通往新莊區及三重區之重要橋樑",
+    "question": "中山橋為通往新莊區及三重區之重要橋樑。",
     "correct_answer": true
   },
   {
@@ -356,18 +356,18 @@
   },
   {
     "id": 72,
-    "question": "「基隆山位於臺灣東北部,行政區隸屬新北市貢寮區,標高588公尺。",
+    "question": "基隆山位於臺灣東北部,行政區隸屬新北市貢寮區,標高588公尺。",
     "correct_answer": false
   },
   {
     "id": 73,
-    "question": "沿著基隆河谷行走的平溪支線鐵路,由三貂嶺至菁桐站,全長12.9公里,終點為菁桐車站,隸屬平溪區",
+    "question": "沿著基隆河谷行走的平溪支線鐵路,由三貂嶺至菁桐站,全長12.9公里,終點為菁桐車站,隸屬平溪區。",
     "correct_answer": true
   },
   {
     "id": 74,
     "question": "新北市政府交通事件裁決處位於板橋區中山路一段143號2樓。",
-    "correct_answer": true
+    "correct_answer": false
   },
   {
     "id": 75,
@@ -396,7 +396,7 @@
   },
   {
     "id": 80,
-    "question": "由蘆洲區中山一路進入三重區後,銜接三和路三段",
+    "question": "由蘆洲區中山一路進入三重區後,銜接三和路三段。",
     "correct_answer": false
   }
 ]

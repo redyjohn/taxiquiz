@@ -1,0 +1,8 @@
+.venv/
+原始下載/
+是非/
+選擇/
+歷史版本/
+manifest.json
+__pycache__/
+*.pyc

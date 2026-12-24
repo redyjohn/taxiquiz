@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import SEOHead from './SEOHead'
+import { QUESTION_BANK_UPDATED } from '../data/questionBankMeta'
 import './AboutPage.css'
 
 function AboutPage() {
@@ -46,7 +47,7 @@ function AboutPage() {
         <section>
           <h2>核對日期</h2>
           <p>
-            最近一次核對日期為 2026 年 12 月 22 日。當日已對照現行法條，完成法規選擇題導讀第 1 頁至第 12 頁（題號 1 至 293），以及法規是非題導讀第 1 頁至第 12 頁（題號 1 至 284）的解析。考照百科中的基本工資、計程車營運調查與規費資料亦已更新。題庫答案與現行法規或現行機關名稱不一致時，解析會註明。地理導讀頁依題庫列出題目與正確答案。
+            題庫更新日期：{QUESTION_BANK_UPDATED}。最近一次核對日期為 {QUESTION_BANK_UPDATED}。當日已依交通法令是非題及選擇題題庫更新法規是非題與選擇題，並對照現行法條完成法規選擇題導讀第 1 頁至第 12 頁（題號 1 至 288），以及法規是非題導讀第 1 頁至第 12 頁（題號 1 至 277）的解析。同日亦已依警政署下載的各縣市地理環境題庫，核對並更新地理是非題與選擇題。考照百科中的基本工資、計程車營運調查與規費資料亦已更新。題庫答案與現行法規或現行機關名稱不一致時，解析會註明。地理導讀頁依題庫列出題目與正確答案。
           </p>
         </section>
 

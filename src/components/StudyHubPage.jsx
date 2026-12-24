@@ -5,6 +5,7 @@ import {
   STUDY_CHUNK_SIZE,
   getStudyBankQuestionCount,
 } from '../data/studyBanks'
+import { QUESTION_BANK_UPDATED } from '../data/questionBankMeta'
 import './StudyPages.css'
 
 function StudyHubPage() {
@@ -21,6 +22,7 @@ function StudyHubPage() {
         <p className="study-lead">
           將題庫拆成每頁約 {STUDY_CHUNK_SIZE} 題的導讀頁，含題目與正確答案，方便搜尋引擎與考生瀏覽。
           正式仍以官方題庫與警察／監理機關公告為準。
+          題庫更新日期：{QUESTION_BANK_UPDATED}。
         </p>
       </header>
 

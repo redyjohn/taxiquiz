@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { questionStructure } from '../data/questionStructure'
+import { QUESTION_BANK_UPDATED } from '../data/questionBankMeta'
 import SEOHead from './SEOHead'
 import './HomePage.css'
 
@@ -287,6 +288,7 @@ function HomePage({ onStartQuiz, onBack }) {
         )}
         <h1>計程車執業登記證 題庫練習系統</h1>
         <p>選擇您要練習的題目範圍。答題後可看正確答案；亦可使用計時模考、錯題本與進度統計。</p>
+        <p className="bank-updated-note">題庫更新日期：{QUESTION_BANK_UPDATED}</p>
         <p className="practice-tools">
           <Link to="/study">題庫分段導讀</Link>
           {' · '}
