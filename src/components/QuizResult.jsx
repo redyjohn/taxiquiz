@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { saveWrongQuestions, recordQuizSession } from '../utils/studyProgress'
+import { trackQuizComplete } from '../utils/analytics'
 import ExplanationBody from './ExplanationBody'
 import './QuizResult.css'
 
@@ -22,6 +23,15 @@ function QuizResult({ questions, answers, quizConfig, onBack, onRetry, onRetryWr
       total: totalCount,
       correct: correctCount,
       timed: !!quizConfig.timed,
+    })
+    trackQuizComplete({
+      category: quizConfig.category,
+      type: quizConfig.type,
+      region: quizConfig.region,
+      timed: !!quizConfig.timed,
+      score,
+      totalQuestions: totalCount,
+      correctAnswers: correctCount,
     })
   }, [])
 

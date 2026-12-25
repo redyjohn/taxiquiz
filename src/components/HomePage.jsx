@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { questionStructure } from '../data/questionStructure'
 import { QUESTION_BANK_UPDATED } from '../data/questionBankMeta'
+import { trackQuizStart } from '../utils/analytics'
 import SEOHead from './SEOHead'
 import './HomePage.css'
 
@@ -119,38 +120,44 @@ function HomePage({ onStartQuiz, onBack }) {
 
   const handleStart = (extra = {}) => {
     if (selectedCategory && selectedType && selectedRange) {
-      onStartQuiz({
+      const config = {
         category: selectedCategory,
         type: selectedType,
         region: selectedRegion || "",
         range: selectedRange,
         ...extra,
-      })
+      }
+      trackQuizStart(config)
+      onStartQuiz(config)
     }
   }
 
   const handleTimedMock = () => {
     // 計時模考：法規或地理的「模擬測驗」優先；否則用當前選擇
     if (selectedCategory === '法規') {
-      onStartQuiz({
+      const config = {
         category: '法規',
         type: '模擬測驗',
         region: '',
         range: { start: 1, end: 50, label: '計時模考' },
         timed: true,
         timeLimitSeconds: 1800,
-      })
+      }
+      trackQuizStart(config)
+      onStartQuiz(config)
       return
     }
     if (selectedCategory === '地理' && selectedRegion) {
-      onStartQuiz({
+      const config = {
         category: '地理',
         type: '縣市綜合測驗',
         region: selectedRegion,
         range: { start: 1, end: 100, label: '計時模考' },
         timed: true,
         timeLimitSeconds: 2400,
-      })
+      }
+      trackQuizStart(config)
+      onStartQuiz(config)
       return
     }
     handleStart({ timed: true, timeLimitSeconds: 1800 })
@@ -342,16 +349,18 @@ function HomePage({ onStartQuiz, onBack }) {
           <div className="start-section">
             <button
               className="start-button timed-button"
-              onClick={() =>
-                onStartQuiz({
+              onClick={() => {
+                const config = {
                   category: '法規',
                   type: '模擬測驗',
                   region: '',
                   range: { start: 1, end: 50, label: '計時模考' },
                   timed: true,
                   timeLimitSeconds: 1800,
-                })
-              }
+                }
+                trackQuizStart(config)
+                onStartQuiz(config)
+              }}
             >
               快速開始：法規 50 題計時模考（30 分鐘）
             </button>

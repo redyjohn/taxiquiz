@@ -63,11 +63,27 @@ function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2>四、第三方服務</h2>
+          <h2>四、Google Analytics（GA4）</h2>
+          <p>
+            本平台使用 Google Analytics 4（GA4）收集匿名化的流量與使用統計資料，以改善網站內容與使用者體驗。GA4 會收集：
+          </p>
+          <ul>
+            <li>頁面瀏覽記錄（不含個人識別資訊）</li>
+            <li>網站使用情況（如練習開始與完成次數、題庫類別等匿名統計）</li>
+            <li>裝置與瀏覽器類型等技術資訊</li>
+          </ul>
+          <p>
+            我們不會透過 GA4 收集任何可識別個人身分的資料。更多關於 Google Analytics 的說明，請參閱
+            <a href="https://support.google.com/analytics/answer/6004245" target="_blank" rel="noopener noreferrer"> Google Analytics 資料保護說明</a>。
+          </p>
+        </section>
+
+        <section>
+          <h2>五、第三方服務</h2>
           <p>本平台可能使用以下第三方服務：</p>
           <ul>
             <li><strong>Google AdSense：</strong>廣告投放與收益服務</li>
-            <li><strong>分析工具：</strong>了解網站使用情況以改善服務</li>
+            <li><strong>Google Analytics 4：</strong>匿名化流量與使用統計分析</li>
             <li><strong>託管服務：</strong>網站託管與 CDN 服務</li>
           </ul>
           <p>
@@ -76,14 +92,14 @@ function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2>五、資料安全</h2>
+          <h2>六、資料安全</h2>
           <p>
             我們採取適當的技術與組織措施保護您的資料安全，防止未經授權的存取、洩露或毀損。
           </p>
         </section>
 
         <section>
-          <h2>六、聯絡我們</h2>
+          <h2>七、聯絡我們</h2>
           <p>
             若您對本隱私權聲明有任何疑問，歡迎來信：
             <a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a>
