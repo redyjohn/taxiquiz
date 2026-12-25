@@ -64,12 +64,14 @@ const staticRoutes = [
     path: '/privacy',
     outputPath: 'privacy/index.html',
     title: '隱私權聲明 - 計程車執業登記證題庫練習',
-    description: '計程車執業登記證題庫練習平台隱私權聲明，說明 Cookie 與 Google AdSense 廣告資料使用。',
+    description: '計程車執業登記證題庫練習平台隱私權聲明，說明 Cookie、Google AdSense 廣告與 Google Analytics 資料使用。',
     content: `
       <h1>隱私權聲明</h1>
       <p>最後更新：2026年12月</p>
       <h2>Cookie 與 Google AdSense</h2>
       <p>本平台可能使用 Cookie，並使用 Google AdSense 投放廣告；Google 可能使用 Cookie 提供相關廣告。您可於 Google 廣告設定管理偏好。</p>
+      <h2>Google Analytics（GA4）</h2>
+      <p>本平台使用 Google Analytics 4（GA4）收集匿名化的流量與使用統計資料，以改善網站內容與使用者體驗。我們不會透過 GA4 收集任何可識別個人身分的資料。</p>
       <p>聯絡：<a href="mailto:redyjohn1008@gmail.com">redyjohn1008@gmail.com</a></p>
     `,
   },

@@ -1,5 +1,7 @@
+import { useEffect } from 'react'
 import { Routes, Route, useNavigate, useLocation, Navigate } from 'react-router-dom'
 import { HelmetProvider } from 'react-helmet-async'
+import { trackPageView } from './utils/analytics'
 import Header from './components/Header'
 import WelcomePage from './components/WelcomePage'
 import HomePage from './components/HomePage'
@@ -22,6 +24,11 @@ import './styles/ui.css'
 
 function App() {
   const navigate = useNavigate()
+  const location = useLocation()
+
+  useEffect(() => {
+    trackPageView(location.pathname, document.title)
+  }, [location.pathname])
 
   return (
     <HelmetProvider>
